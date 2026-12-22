@@ -1,14 +1,15 @@
 import pickle, sys, time
 import jax, jax.numpy as jnp, numpy as np, optax
 import net, data
+from pfade import DATA
 
 tag, steps = sys.argv[1], int(sys.argv[2])
 nach = len(sys.argv) > 3  # Nachtraining auf den Gewichten des ersten Laufs
 sig = 1.6 if tag == "hr" else 1.3
-z = np.load(f"/home/claude/pv_data/{tag}{'2' if nach else ''}.npz")
+z = np.load(f"{DATA}/{tag}{'2' if nach else ''}.npz")
 D = {k: z[k] for k in z.files}
 n = len(D["im"])
-p = jax.tree.map(jnp.asarray, pickle.load(open(f"/home/claude/pv_data/{tag}.pkl", "rb"))) if nach else net.init(1)
+p = jax.tree.map(jnp.asarray, pickle.load(open(f"{DATA}/{tag}.pkl", "rb"))) if nach else net.init(1)
 opt = optax.chain(optax.clip_by_global_norm(1.0), optax.adam(optax.warmup_cosine_decay_schedule(2e-4, 1.5e-3 if nach else 3e-3, 100 if nach else 200, steps, 2e-5)))
 st = opt.init(p)
 
@@ -34,4 +35,4 @@ for i in range(steps):
     hist.append(float(l))
     if (i + 1) % 100 == 0:
         print(tag, i + 1, "%.4f" % np.mean(hist[-100:]), [round(float(a), 4) for a in aux], "%.0fs" % (time.time() - t0), flush=True)
-        pickle.dump(jax.tree.map(np.asarray, p), open(f"/home/claude/pv_data/{tag}{'_neu' if nach else ''}.pkl", "wb"))
+        pickle.dump(jax.tree.map(np.asarray, p), open(f"{DATA}/{tag}{'_neu' if nach else ''}.pkl", "wb"))

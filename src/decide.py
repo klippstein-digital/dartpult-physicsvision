@@ -12,7 +12,7 @@ from scipy.stats import beta, norm, qmc, t as tdist
 import geometry as G
 from scene import RING
 
-DATA = "/home/claude/pv_data"
+from pfade import DATA
 NU = 5  # Freiheitsgrade der schweren Ränder
 NS = 2048
 _u = np.clip(qmc.Sobol(66, seed=3).random(NS), 1e-6, 1 - 1e-6)

@@ -45,9 +45,9 @@ for v in ("V1", "K"):
             h = hs[k[0]]
             if h["S"] >= tau: n["gezaehlt"] += 1; n["falsch"] += t["field"] != h["f"]; continue
             c = min(r[key], key=lambda d: np.hypot(*(d["uv"] - t["uv"])))["conf"]
-            if h["S"] == 0: n["geprueft"] += 1
-            elif c < tau: n["echtheit"] += 1
-            else: n["draht"] += 1
+            if c < tau: n["echtheit"] += 1  # schon die Echtheit allein liegt unter der Schwelle
+            elif h["S"] == 0: n["geprueft"] += 1  # nur die Kontrollprüfungen schlagen an
+            else: n["draht"] += 1  # erst die Feldwahrscheinlichkeit drückt unter die Schwelle
     out["gruende " + v] = n
 # (d) die Fehler
 for v in ("V1", "K"):

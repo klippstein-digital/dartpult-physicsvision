@@ -1,14 +1,15 @@
 """Beispielbild für die Studie: Messung, Fehlerellipse und Entscheidung an einer eigenen synthetischen Szene."""
-import json, pickle, sys, warnings
+import pickle, sys, warnings
 import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 import data, decide as D, geometry as G, methods as M, run_extract as RE, scene as S
+from pfade import netz
 
 warnings.filterwarnings("ignore")
 seed, out, tau = int(sys.argv[1]), sys.argv[2], float(sys.argv[3])
-pH, pL = (pickle.load(open(f"/home/claude/pv_data/{t}.pkl", "rb")) for t in ("hr", "lr"))
+pH, pL = (pickle.load(open(netz(t), "rb")) for t in ("hr", "lr"))
 m = D.train_models(D.load("dev"))
 sc, im, x0, y0 = RE.render(seed, "grund")
 rec = [RE.analyse(seed, "grund", pH, pL)]
@@ -45,33 +46,39 @@ for i, tr in enumerate(r["truth"]):
     else:
         info.append((tr, None, False))
     print(tr["field"], "sichtbar", tr["contact_visible"], "Draht %.1f mm" % tr["wire"], None if h is None else (h["f"], round(h["S"], 3), "Fehler %.2f mm" % np.hypot(h["x"] - tr["x"], h["y"] - tr["y"])))
-F = lambda s, b=False: ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans%s.ttf" % ("-Bold" if b else ""), s)
-H0 = 1080
+
+
+def F(s, b=False):
+    for p in ("/usr/share/fonts/truetype/dejavu/DejaVuSans%s.ttf" % ("-Bold" if b else ""), "/System/Library/Fonts/Supplemental/Arial%s.ttf" % (" Bold" if b else "")):
+        try:
+            return ImageFont.truetype(p, s)
+        except OSError:
+            pass
+    return ImageFont.load_default(s)
+
+
+H0, WR, HB, HL = 972, 340, 324, 224  # Höhe, rechte Spalte, Block je Dart, Lupe
 s = H0 / big.shape[0]
 left = Image.fromarray(cv2.resize(big, None, fx=s, fy=s, interpolation=cv2.INTER_AREA))
-cv = Image.new("RGB", (left.width + 24 + 640, H0), (250, 250, 248))
+cv = Image.new("RGB", (left.width + 20 + WR, H0), (250, 250, 248))
 cv.paste(left, (0, 0))
 dr = ImageDraw.Draw(cv)
-y = 0
 for i, (tr, h, ok) in enumerate(info):
-    c = P(tr["uv"]); half = 15 * Z
-    pad = np.pad(big, ((half, half), (half, half), (0, 0)), mode="edge")
-    ins = Image.fromarray(cv2.resize(pad[c[1]:c[1] + 2 * half, c[0]:c[0] + 2 * half], (344, 344), interpolation=cv2.INTER_CUBIC))
-    cv.paste(ins, (left.width + 24, y))
+    c = P(tr["uv"]); hy = 11 * Z; hx = round(hy * WR / HL)
+    pad = np.pad(big, ((hx, hx), (hx, hx), (0, 0)), mode="edge")
+    ins = Image.fromarray(cv2.resize(pad[c[1] + hx - hy:c[1] + hx + hy, c[0]:c[0] + 2 * hx], (WR, HL), interpolation=cv2.INTER_CUBIC))
+    x0i, y = left.width + 20, i * HB
+    cv.paste(ins, (x0i, y))
     px, py = c[0] * s, c[1] * s
-    dr.ellipse([px - 17, py - 17, px + 17, py + 17], outline=(255, 0, 255), width=3)
-    dr.text((px + 20, py - 38), str(i + 1), font=F(28, True), fill=(255, 0, 255), stroke_width=3, stroke_fill=(255, 255, 255))
-    tx = left.width + 24 + 344 + 22
-    dr.text((tx, y + 40), "Dart %d" % (i + 1), font=F(30, True), fill=(30, 30, 30))
+    dr.ellipse([px - 17, py - 17, px + 17, py + 17], outline=(255, 0, 255), width=4)
+    dr.text((px + 16, py - 46), str(i + 1), font=F(36, True), fill=(255, 0, 255), stroke_width=4, stroke_fill=(255, 255, 255))
     if not tr["contact_visible"]:
-        L = ["Kontakt verdeckt", "nicht bestimmbar"]
+        a = "verdeckt"
     elif h is None or h["S"] == 0:
-        L = ["Kontakt sichtbar,", "aber nicht erkannt"]
+        a = "nicht erkannt"
     else:
-        L = ["Feld %s" % h["f"], "Sicherheit %d %%" % np.floor(100 * h["S"])]
-    for j, z in enumerate(L):
-        dr.text((tx, y + 92 + 38 * j), z, font=F(25), fill=(60, 60, 60))
-    dr.text((tx, y + 188), "zählen" if ok else "nachfragen", font=F(30, True), fill=(0, 120, 60) if ok else (190, 70, 0))
-    y += 368
-cv.save(out)
-json.dump(dict(seed=seed), open("/tmp/bild.json", "w"))
+        a = "%s, %d %%" % (h["f"], np.floor(100 * h["S"]))
+    dr.text((x0i, y + HL + 4), "%d: %s" % (i + 1, a), font=F(33, True), fill=(30, 30, 30))
+    dr.text((x0i, y + HL + 44), "zählen" if ok else "nachfragen", font=F(33, True), fill=(0, 120, 60) if ok else (190, 70, 0))
+cv.save(out, quality=90)
+print(cv.size)

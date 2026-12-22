@@ -7,6 +7,7 @@ import numpy as np
 
 import data, methods, net
 import scene as S
+from pfade import DATA, netz
 
 SETS = {  # Name: (Startwert, Anzahl, Bereich) – disjunkte Zufallsbereiche, Training liegt bei 5/6 Mio.
     "dev": (100_000, 400, "grund"),
@@ -52,11 +53,11 @@ def analyse(seed, dom, pH, pL):
 if __name__ == "__main__":
     name, part, parts = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
     start, n, dom = SETS[name]
-    pH, pL = (pickle.load(open(f"/home/claude/pv_data/{t}.pkl", "rb")) for t in ("hr", "lr"))
+    pH, pL = (pickle.load(open(netz(t), "rb")) for t in ("hr", "lr"))
     out, t0 = [], time.time()
     for i in range(part, n, parts):
         out.append(analyse(start + i, dom, pH, pL))
         if len(out) % 50 == 0:
             print(name, part, len(out), "%.2f s/Bild" % ((time.time() - t0) / len(out)), flush=True)
-    pickle.dump(out, open(f"/home/claude/pv_data/mess_{name}_{part}.pkl", "wb"))
+    pickle.dump(out, open(f"{DATA}/mess_{name}_{part}.pkl", "wb"))
     print(name, part, "fertig", flush=True)

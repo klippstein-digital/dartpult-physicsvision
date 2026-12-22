@@ -37,7 +37,7 @@ try:
     def p(x):
         return mb.relu(x=x)
 
-    ct.convert(p, convert_to="mlprogram", minimum_deployment_target=ct.target.iOS17).save("/tmp/DartpultYOLOX.mlmodel")
+    ct.convert(p, convert_to="mlprogram", minimum_deployment_target=ct.target.iOS17).save("DartpultYOLOX.mlmodel")
     out["endung"] = "gespeichert"
 except Exception as e:
     out["endung"] = str(e)[:200]

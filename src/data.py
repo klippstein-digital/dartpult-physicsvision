@@ -8,6 +8,7 @@ import cv2
 import numpy as np
 
 import scene as S
+from pfade import DATA
 
 N = 128
 SX, SY = 1080 / 640, 1920 / 640  # Stauchung des Bestands auf 640×640
@@ -96,10 +97,10 @@ def targets(cls, inst, tips, X, sig):
 if __name__ == "__main__":
     which = sys.argv[1] if len(sys.argv) > 1 else "beide"
     if which in ("hr", "beide"):
-        build("/home/claude/pv_data/hr.npz", 12000, False, 5_000_000)
+        build(DATA + "/hr.npz", 12000, False, 5_000_000)
     if which in ("lr", "beide"):
-        build("/home/claude/pv_data/lr.npz", 12000, True, 6_000_000)
+        build(DATA + "/lr.npz", 12000, True, 6_000_000)
     if which == "nach":  # Nachtraining: mehr leere Brettstellen mit blanken Drähten
-        build("/home/claude/pv_data/hr2.npz", 8000, False, 7_000_000, (0.45, 0.60), 1)
-        build("/home/claude/pv_data/lr2.npz", 8000, True, 8_000_000, (0.45, 0.60), 1)
+        build(DATA + "/hr2.npz", 8000, False, 7_000_000, (0.45, 0.60), 1)
+        build(DATA + "/lr2.npz", 8000, True, 8_000_000, (0.45, 0.60), 1)
     print("fertig")

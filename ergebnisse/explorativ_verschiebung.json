@@ -1,0 +1,182 @@
+{
+ "test": {
+  "bilder": 1500,
+  "kalibrierpunkte": {
+   "1": 1,
+   "2": 1,
+   "3": 141,
+   "4": 1357
+  },
+  "vier_punkte": {
+   "fehlt": 2,
+   "median": 1.0219950286092754,
+   "p95": 14.486439411059722,
+   "median_nur_4": 0.9762499507032886
+  },
+  "ringmetrik": {
+   "fehlt": 0,
+   "median": 0.19618192371166265,
+   "p95": 0.41106252131721255,
+   "maximum": 1.4453138129275351
+  },
+  "B0-nativ kalibriert": {
+   "gefunden_sichtbar": 0.8601917723476648,
+   "feld_richtig": 0.7984496124031008,
+   "feld_richtig_nur_4_punkte": 0.8370468905886266,
+   "feld_richtig_unter_gefundenen": 0.9584824624194703
+  },
+  "V1": {
+   "gefunden_sichtbar": 0.9508196721311475,
+   "feld_richtig": 0.9010137149672034,
+   "feld_richtig_nur_4_punkte": 0.900232790156302,
+   "feld_richtig_unter_gefundenen": 0.9764135702746365,
+   "angenommen": 1611,
+   "scheinpunkte": 4,
+   "falsches_feld": 0
+  },
+  "K": {
+   "gefunden_sichtbar": 0.9471079492731209,
+   "feld_richtig": 0.9016100178890877,
+   "feld_richtig_nur_4_punkte": 0.9005653475224477,
+   "feld_richtig_unter_gefundenen": 0.9808627959779436,
+   "angenommen": 1568,
+   "scheinpunkte": 3,
+   "falsches_feld": 0
+  }
+ },
+ "v_brett": {
+  "bilder": 400,
+  "kalibrierpunkte": {
+   "0": 12,
+   "1": 55,
+   "2": 100,
+   "3": 118,
+   "4": 115
+  },
+  "vier_punkte": {
+   "fehlt": 167,
+   "median": 6.628211787250249,
+   "p95": 22.14476198683456,
+   "median_nur_4": 1.511115235222681
+  },
+  "ringmetrik": {
+   "fehlt": 81,
+   "median": 0.34696370105368707,
+   "p95": 0.7561711854501109,
+   "maximum": 1.489933230661029
+  },
+  "B0-nativ kalibriert": {
+   "gefunden_sichtbar": 0.2511961722488038,
+   "feld_richtig": 0.19748858447488585,
+   "feld_richtig_nur_4_punkte": 0.4418604651162791,
+   "feld_richtig_unter_gefundenen": 0.8160377358490566
+  },
+  "V1": {
+   "gefunden_sichtbar": 0.4772727272727273,
+   "feld_richtig": 0.4417808219178082,
+   "feld_richtig_nur_4_punkte": 0.5503875968992248,
+   "feld_richtig_unter_gefundenen": 0.9602977667493796,
+   "angenommen": 181,
+   "scheinpunkte": 0,
+   "falsches_feld": 1
+  },
+  "K": {
+   "gefunden_sichtbar": 0.4677033492822967,
+   "feld_richtig": 0.432648401826484,
+   "feld_richtig_nur_4_punkte": 0.5348837209302325,
+   "feld_richtig_unter_gefundenen": 0.959493670886076,
+   "angenommen": 171,
+   "scheinpunkte": 0,
+   "falsches_feld": 1
+  }
+ },
+ "v_licht": {
+  "bilder": 400,
+  "kalibrierpunkte": {
+   "0": 80,
+   "1": 84,
+   "2": 85,
+   "3": 82,
+   "4": 69
+  },
+  "vier_punkte": {
+   "fehlt": 249,
+   "median": 8.69009640148614,
+   "p95": 23.573998114729218,
+   "median_nur_4": 1.1994665352893752
+  },
+  "ringmetrik": {
+   "fehlt": 232,
+   "median": 0.27586001523416714,
+   "p95": 0.6127221181878629,
+   "maximum": 0.9915542268429898
+  },
+  "B0-nativ kalibriert": {
+   "gefunden_sichtbar": 0.08045977011494253,
+   "feld_richtig": 0.06140350877192982,
+   "feld_richtig_nur_4_punkte": 0.22839506172839505,
+   "feld_richtig_unter_gefundenen": 0.8
+  },
+  "V1": {
+   "gefunden_sichtbar": 0.1413793103448276,
+   "feld_richtig": 0.11951754385964912,
+   "feld_richtig_nur_4_punkte": 0.30864197530864196,
+   "feld_richtig_unter_gefundenen": 0.872,
+   "angenommen": 29,
+   "scheinpunkte": 1,
+   "falsches_feld": 0
+  },
+  "K": {
+   "gefunden_sichtbar": 0.1425287356321839,
+   "feld_richtig": 0.12171052631578948,
+   "feld_richtig_nur_4_punkte": 0.30246913580246915,
+   "feld_richtig_unter_gefundenen": 0.8809523809523809,
+   "angenommen": 25,
+   "scheinpunkte": 1,
+   "falsches_feld": 0
+  }
+ },
+ "v_optik": {
+  "bilder": 400,
+  "kalibrierpunkte": {
+   "3": 43,
+   "4": 357
+  },
+  "vier_punkte": {
+   "fehlt": 0,
+   "median": 1.034380073188995,
+   "p95": 15.738677474262825,
+   "median_nur_4": 0.9808746683442264
+  },
+  "ringmetrik": {
+   "fehlt": 1,
+   "median": 0.20843270546754844,
+   "p95": 0.42267033010597854,
+   "maximum": 1.0691773146171881
+  },
+  "B0-nativ kalibriert": {
+   "gefunden_sichtbar": 0.8473019517795637,
+   "feld_richtig": 0.7777777777777778,
+   "feld_richtig_nur_4_punkte": 0.8299748110831234,
+   "feld_richtig_unter_gefundenen": 0.9528301886792453
+  },
+  "V1": {
+   "gefunden_sichtbar": 0.9414466130884042,
+   "feld_richtig": 0.8866886688668867,
+   "feld_richtig_nur_4_punkte": 0.889168765743073,
+   "feld_richtig_unter_gefundenen": 0.9769696969696969,
+   "angenommen": 422,
+   "scheinpunkte": 2,
+   "falsches_feld": 0
+  },
+  "K": {
+   "gefunden_sichtbar": 0.9414466130884042,
+   "feld_richtig": 0.8866886688668867,
+   "feld_richtig_nur_4_punkte": 0.8916876574307305,
+   "feld_richtig_unter_gefundenen": 0.9769696969696969,
+   "angenommen": 410,
+   "scheinpunkte": 1,
+   "falsches_feld": 0
+  }
+ }
+}

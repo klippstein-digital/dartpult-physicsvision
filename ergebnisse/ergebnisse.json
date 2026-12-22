@@ -1,0 +1,1856 @@
+{
+ "verfahren": {
+  "B0-640 Produktionsregel": {
+   "schwelle": null,
+   "kal": {
+    "angenommen": 1248,
+    "falsch": 87,
+    "rate": 0.06971153846153846,
+    "grenze95": 0.08274130991245407,
+    "abdeckung": 0.4518049869743208,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 4,
+     "falsch": 1,
+     "abdeckung": 0.03225806451612903
+    },
+    "ort_median": 1.7133378351136417,
+    "ort_p95": 14.307357187921594,
+    "feld_richtig_ohne_enthaltung": 0.6557499069594344,
+    "gefunden_sichtbar": 0.7682403433476395,
+    "drahtnah": {
+     "abdeckung": 0.35526315789473684,
+     "falsch": 26,
+     "angenommen": 162
+    }
+   },
+   "test": {
+    "angenommen": 1684,
+    "falsch": 125,
+    "rate": 0.07422802850356294,
+    "grenze95": 0.08559380151083994,
+    "abdeckung": 0.48389982110912344,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 2,
+     "falsch": 0,
+     "abdeckung": 0.01652892561983471
+    },
+    "ort_median": 1.6590094481735196,
+    "ort_p95": 13.050200366339263,
+    "feld_richtig_ohne_enthaltung": 0.6732259988073942,
+    "gefunden_sichtbar": 0.7791524899474173,
+    "drahtnah": {
+     "abdeckung": 0.3874538745387454,
+     "falsch": 31,
+     "angenommen": 210
+    }
+   },
+   "v_brett": {
+    "angenommen": 170,
+    "falsch": 29,
+    "rate": 0.17058823529411765,
+    "grenze95": 0.22522656936720875,
+    "abdeckung": 0.1723744292237443,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 2.6801106864986286,
+    "ort_p95": 18.76952637298421,
+    "feld_richtig_ohne_enthaltung": 0.3116438356164384,
+    "gefunden_sichtbar": 0.40311004784689,
+    "drahtnah": {
+     "abdeckung": 0.26153846153846155,
+     "falsch": 1,
+     "angenommen": 17
+    }
+   },
+   "v_licht": {
+    "angenommen": 110,
+    "falsch": 9,
+    "rate": 0.08181818181818182,
+    "grenze95": 0.13842980902105426,
+    "abdeckung": 0.11403508771929824,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 2.360687106910783,
+    "ort_p95": 14.414832997918108,
+    "feld_richtig_ohne_enthaltung": 0.33223684210526316,
+    "gefunden_sichtbar": 0.40229885057471265,
+    "drahtnah": {
+     "abdeckung": 0.11475409836065574,
+     "falsch": 1,
+     "angenommen": 7
+    }
+   },
+   "v_optik": {
+    "angenommen": 447,
+    "falsch": 37,
+    "rate": 0.08277404921700224,
+    "grenze95": 0.10745540019600194,
+    "abdeckung": 0.4730473047304731,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 1,
+     "falsch": 0,
+     "abdeckung": 0.02631578947368421
+    },
+    "ort_median": 1.774659134547595,
+    "ort_p95": 15.238610298897479,
+    "feld_richtig_ohne_enthaltung": 0.6490649064906491,
+    "gefunden_sichtbar": 0.7715269804822044,
+    "drahtnah": {
+     "abdeckung": 0.32894736842105265,
+     "falsch": 11,
+     "angenommen": 50
+    }
+   }
+  },
+  "B0-nativ Produktionsregel": {
+   "schwelle": null,
+   "kal": {
+    "angenommen": 1883,
+    "falsch": 119,
+    "rate": 0.06319702602230483,
+    "grenze95": 0.07320234264612548,
+    "abdeckung": 0.6706363974692966,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 5,
+     "falsch": 1,
+     "abdeckung": 0.04032258064516129
+    },
+    "ort_median": 1.0017217406033965,
+    "ort_p95": 9.096968092531009,
+    "feld_richtig_ohne_enthaltung": 0.7848902121324898,
+    "gefunden_sichtbar": 0.852516582130316,
+    "drahtnah": {
+     "abdeckung": 0.6478599221789884,
+     "falsch": 12,
+     "angenommen": 333
+    }
+   },
+   "test": {
+    "angenommen": 2411,
+    "falsch": 156,
+    "rate": 0.06470344255495646,
+    "grenze95": 0.07355166484136968,
+    "abdeckung": 0.6866428145497913,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 3,
+     "falsch": 1,
+     "abdeckung": 0.024793388429752067
+    },
+    "ort_median": 1.017707591218934,
+    "ort_p95": 9.16242329000308,
+    "feld_richtig_ohne_enthaltung": 0.7984496124031008,
+    "gefunden_sichtbar": 0.8601917723476648,
+    "drahtnah": {
+     "abdeckung": 0.6360708534621579,
+     "falsch": 17,
+     "angenommen": 395
+    }
+   },
+   "v_brett": {
+    "angenommen": 216,
+    "falsch": 59,
+    "rate": 0.27314814814814814,
+    "grenze95": 0.32748746848499816,
+    "abdeckung": 0.2100456621004566,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 1,
+     "falsch": 1,
+     "abdeckung": 0.025
+    },
+    "ort_median": 2.3040839039760663,
+    "ort_p95": 19.297491077599613,
+    "feld_richtig_ohne_enthaltung": 0.19748858447488585,
+    "gefunden_sichtbar": 0.2511961722488038,
+    "drahtnah": {
+     "abdeckung": 0.6923076923076923,
+     "falsch": 9,
+     "angenommen": 27
+    }
+   },
+   "v_licht": {
+    "angenommen": 82,
+    "falsch": 32,
+    "rate": 0.3902439024390244,
+    "grenze95": 0.48688354866293815,
+    "abdeckung": 0.0625,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 2.4430431574043188,
+    "ort_p95": 21.820735569324217,
+    "feld_richtig_ohne_enthaltung": 0.06140350877192982,
+    "gefunden_sichtbar": 0.08045977011494253,
+    "drahtnah": {
+     "abdeckung": 0.7333333333333333,
+     "falsch": 3,
+     "angenommen": 11
+    }
+   },
+   "v_optik": {
+    "angenommen": 654,
+    "falsch": 53,
+    "rate": 0.08103975535168195,
+    "grenze95": 0.10080313177998708,
+    "abdeckung": 0.6798679867986799,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 1,
+     "falsch": 0,
+     "abdeckung": 0.02631578947368421
+    },
+    "ort_median": 1.0488612530797436,
+    "ort_p95": 10.580659792269515,
+    "feld_richtig_ohne_enthaltung": 0.7777777777777778,
+    "gefunden_sichtbar": 0.8473019517795637,
+    "drahtnah": {
+     "abdeckung": 0.6459627329192547,
+     "falsch": 8,
+     "angenommen": 104
+    }
+   }
+  },
+  "B0-640 kalibriert": {
+   "schwelle": "keine Schwelle hält die Grenze",
+   "kal": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 1.7133378351136417,
+    "ort_p95": 14.307357187921594,
+    "feld_richtig_ohne_enthaltung": 0.6557499069594344,
+    "gefunden_sichtbar": 0.7682403433476395,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "test": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 1.6590094481735196,
+    "ort_p95": 13.050200366339263,
+    "feld_richtig_ohne_enthaltung": 0.6732259988073942,
+    "gefunden_sichtbar": 0.7791524899474173,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_brett": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 2.6801106864986286,
+    "ort_p95": 18.76952637298421,
+    "feld_richtig_ohne_enthaltung": 0.3116438356164384,
+    "gefunden_sichtbar": 0.40311004784689,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_licht": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 2.360687106910783,
+    "ort_p95": 14.414832997918108,
+    "feld_richtig_ohne_enthaltung": 0.33223684210526316,
+    "gefunden_sichtbar": 0.40229885057471265,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_optik": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 1.774659134547595,
+    "ort_p95": 15.238610298897479,
+    "feld_richtig_ohne_enthaltung": 0.6490649064906491,
+    "gefunden_sichtbar": 0.7715269804822044,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   }
+  },
+  "B0-nativ kalibriert": {
+   "schwelle": "keine Schwelle hält die Grenze",
+   "kal": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 1.0017217406033965,
+    "ort_p95": 9.096968092531009,
+    "feld_richtig_ohne_enthaltung": 0.7848902121324898,
+    "gefunden_sichtbar": 0.852516582130316,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "test": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 1.017707591218934,
+    "ort_p95": 9.16242329000308,
+    "feld_richtig_ohne_enthaltung": 0.7984496124031008,
+    "gefunden_sichtbar": 0.8601917723476648,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_brett": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 2.3040839039760663,
+    "ort_p95": 19.297491077599613,
+    "feld_richtig_ohne_enthaltung": 0.19748858447488585,
+    "gefunden_sichtbar": 0.2511961722488038,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_licht": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 2.4430431574043188,
+    "ort_p95": 21.820735569324217,
+    "feld_richtig_ohne_enthaltung": 0.06140350877192982,
+    "gefunden_sichtbar": 0.08045977011494253,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_optik": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 1.0488612530797436,
+    "ort_p95": 10.580659792269515,
+    "feld_richtig_ohne_enthaltung": 0.7777777777777778,
+    "gefunden_sichtbar": 0.8473019517795637,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   }
+  },
+  "V1": {
+   "schwelle": 0.9288955954574938,
+   "kal": {
+    "angenommen": 1194,
+    "falsch": 6,
+    "rate": 0.005025125628140704,
+    "grenze95": 0.00989400120635915,
+    "abdeckung": 0.44250093040565686,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.4774840314938672,
+    "ort_p95": 2.7465668150737734,
+    "feld_richtig_ohne_enthaltung": 0.8857461853368068,
+    "gefunden_sichtbar": 0.9387436597737027,
+    "ueberdeckung95": 0.9305901911886949,
+    "drahtnah": {
+     "abdeckung": 0.2616984402079723,
+     "falsch": 0,
+     "angenommen": 151
+    }
+   },
+   "test": {
+    "angenommen": 1611,
+    "falsch": 4,
+    "rate": 0.002482929857231533,
+    "grenze95": 0.005672803143677797,
+    "abdeckung": 0.4791293977340489,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.4781666657393906,
+    "ort_p95": 2.638837807841521,
+    "feld_richtig_ohne_enthaltung": 0.9010137149672034,
+    "gefunden_sichtbar": 0.9508196721311475,
+    "ueberdeckung95": 0.929733246584255,
+    "drahtnah": {
+     "abdeckung": 0.29101283880171186,
+     "falsch": 0,
+     "angenommen": 204
+    }
+   },
+   "v_brett": {
+    "angenommen": 181,
+    "falsch": 1,
+    "rate": 0.0055248618784530384,
+    "grenze95": 0.025939690811487618,
+    "abdeckung": 0.20662100456621005,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.6012776669400915,
+    "ort_p95": 5.797801637150801,
+    "feld_richtig_ohne_enthaltung": 0.4417808219178082,
+    "gefunden_sichtbar": 0.4772727272727273,
+    "ueberdeckung95": 0.8796992481203008,
+    "drahtnah": {
+     "abdeckung": 0.24,
+     "falsch": 1,
+     "angenommen": 18
+    }
+   },
+   "v_licht": {
+    "angenommen": 29,
+    "falsch": 1,
+    "rate": 0.034482758620689655,
+    "grenze95": 0.1533920245261827,
+    "abdeckung": 0.03070175438596491,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.7290984025617752,
+    "ort_p95": 16.60860520909736,
+    "feld_richtig_ohne_enthaltung": 0.11951754385964912,
+    "gefunden_sichtbar": 0.1413793103448276,
+    "ueberdeckung95": 0.8373983739837398,
+    "drahtnah": {
+     "abdeckung": 0.16666666666666666,
+     "falsch": 0,
+     "angenommen": 4
+    }
+   },
+   "v_optik": {
+    "angenommen": 422,
+    "falsch": 2,
+    "rate": 0.004739336492890996,
+    "grenze95": 0.014843189043747155,
+    "abdeckung": 0.46204620462046203,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.5223189954407328,
+    "ort_p95": 3.317009980939909,
+    "feld_richtig_ohne_enthaltung": 0.8866886688668867,
+    "gefunden_sichtbar": 0.9414466130884042,
+    "ueberdeckung95": 0.9329268292682927,
+    "drahtnah": {
+     "abdeckung": 0.21348314606741572,
+     "falsch": 0,
+     "angenommen": 38
+    }
+   }
+  },
+  "V2": {
+   "schwelle": 0.9305794840403917,
+   "kal": {
+    "angenommen": 1166,
+    "falsch": 5,
+    "rate": 0.004288164665523156,
+    "grenze95": 0.008995023132339951,
+    "abdeckung": 0.43208038704875323,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.5183992522114454,
+    "ort_p95": 2.6618932719024975,
+    "feld_richtig_ohne_enthaltung": 0.880535913658355,
+    "gefunden_sichtbar": 0.9336714787358564,
+    "ueberdeckung95": 0.9394066025908901,
+    "drahtnah": {
+     "abdeckung": 0.23909249563699825,
+     "falsch": 0,
+     "angenommen": 137
+    }
+   },
+   "test": {
+    "angenommen": 1587,
+    "falsch": 4,
+    "rate": 0.002520478890989288,
+    "grenze95": 0.00575845285885182,
+    "abdeckung": 0.4719737626714371,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.4950094391997327,
+    "ort_p95": 2.5214773523486986,
+    "feld_richtig_ohne_enthaltung": 0.9016100178890877,
+    "gefunden_sichtbar": 0.9471079492731209,
+    "ueberdeckung95": 0.9480731548007838,
+    "drahtnah": {
+     "abdeckung": 0.27482014388489207,
+     "falsch": 0,
+     "angenommen": 191
+    }
+   },
+   "v_brett": {
+    "angenommen": 178,
+    "falsch": 1,
+    "rate": 0.0056179775280898875,
+    "grenze95": 0.026372284802073202,
+    "abdeckung": 0.20319634703196346,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 1,
+     "falsch": 0,
+     "abdeckung": 0.025
+    },
+    "ort_median": 0.6291105128731146,
+    "ort_p95": 5.947668744169569,
+    "feld_richtig_ohne_enthaltung": 0.432648401826484,
+    "gefunden_sichtbar": 0.4677033492822967,
+    "ueberdeckung95": 0.8516624040920716,
+    "drahtnah": {
+     "abdeckung": 0.2714285714285714,
+     "falsch": 1,
+     "angenommen": 19
+    }
+   },
+   "v_licht": {
+    "angenommen": 26,
+    "falsch": 1,
+    "rate": 0.038461538461538464,
+    "grenze95": 0.16983122300038342,
+    "abdeckung": 0.027412280701754384,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.826820462095121,
+    "ort_p95": 18.235682760121552,
+    "feld_richtig_ohne_enthaltung": 0.12171052631578948,
+    "gefunden_sichtbar": 0.1425287356321839,
+    "ueberdeckung95": 0.8145161290322581,
+    "drahtnah": {
+     "abdeckung": 0.13043478260869565,
+     "falsch": 0,
+     "angenommen": 3
+    }
+   },
+   "v_optik": {
+    "angenommen": 415,
+    "falsch": 1,
+    "rate": 0.0024096385542168677,
+    "grenze95": 0.011379566538558426,
+    "abdeckung": 0.45544554455445546,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.511123247309448,
+    "ort_p95": 2.8130212421517697,
+    "feld_richtig_ohne_enthaltung": 0.8866886688668867,
+    "gefunden_sichtbar": 0.9414466130884042,
+    "ueberdeckung95": 0.9524390243902439,
+    "drahtnah": {
+     "abdeckung": 0.2111111111111111,
+     "falsch": 0,
+     "angenommen": 38
+    }
+   }
+  },
+  "V3": {
+   "schwelle": "keine Schwelle hält die Grenze",
+   "kal": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 6.525439685852616,
+    "ort_p95": 21.812434484977413,
+    "feld_richtig_ohne_enthaltung": 0.5150725716412355,
+    "gefunden_sichtbar": 0.7077643386656263,
+    "ueberdeckung95": 0.8671444321940464,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "test": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 6.552255501891379,
+    "ort_p95": 21.274725143311063,
+    "feld_richtig_ohne_enthaltung": 0.5378652355396542,
+    "gefunden_sichtbar": 0.7299721620785647,
+    "ueberdeckung95": 0.8728813559322034,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_brett": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 8.072492926431806,
+    "ort_p95": 22.05091535055402,
+    "feld_richtig_ohne_enthaltung": 0.3721461187214612,
+    "gefunden_sichtbar": 0.5370813397129187,
+    "ueberdeckung95": 0.7839643652561247,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_licht": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 9.792920870104044,
+    "ort_p95": 22.710229659110126,
+    "feld_richtig_ohne_enthaltung": 0.15570175438596492,
+    "gefunden_sichtbar": 0.24022988505747125,
+    "ueberdeckung95": 0.7464114832535885,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_optik": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 7.247139292674806,
+    "ort_p95": 21.74641351203212,
+    "feld_richtig_ohne_enthaltung": 0.5027502750275028,
+    "gefunden_sichtbar": 0.7175660160734788,
+    "ueberdeckung95": 0.8304,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   }
+  },
+  "V4": {
+   "schwelle": "keine Schwelle hält die Grenze",
+   "kal": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 3.121434238408283,
+    "ort_p95": 18.269960341583335,
+    "feld_richtig_ohne_enthaltung": 0.41868254558987716,
+    "gefunden_sichtbar": 0.51736246586032,
+    "ueberdeckung95": 0.6500754147812972,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "test": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 3.0706297720225413,
+    "ort_p95": 17.97866731577926,
+    "feld_richtig_ohne_enthaltung": 0.4603458556946929,
+    "gefunden_sichtbar": 0.5539746365604702,
+    "ueberdeckung95": 0.638749302065885,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_brett": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 5.753110481921791,
+    "ort_p95": 21.21746621308531,
+    "feld_richtig_ohne_enthaltung": 0.3835616438356164,
+    "gefunden_sichtbar": 0.5454545454545454,
+    "ueberdeckung95": 0.4780701754385965,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_licht": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 11.202592539222483,
+    "ort_p95": 22.589897383616005,
+    "feld_richtig_ohne_enthaltung": 0.16337719298245615,
+    "gefunden_sichtbar": 0.267816091954023,
+    "ueberdeckung95": 0.18025751072961374,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_optik": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 3.0571577462777917,
+    "ort_p95": 17.339301821780296,
+    "feld_richtig_ohne_enthaltung": 0.43784378437843785,
+    "gefunden_sichtbar": 0.5350172215843858,
+    "ueberdeckung95": 0.6609442060085837,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   }
+  },
+  "V5": {
+   "schwelle": 0.9288168431890679,
+   "kal": {
+    "angenommen": 1198,
+    "falsch": 6,
+    "rate": 0.005008347245409015,
+    "grenze95": 0.00986104681070855,
+    "abdeckung": 0.4439895794566431,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.4774840314938672,
+    "ort_p95": 2.7465668150737734,
+    "feld_richtig_ohne_enthaltung": 0.8846296985485672,
+    "gefunden_sichtbar": 0.9387436597737027,
+    "ueberdeckung95": 0.9305901911886949,
+    "drahtnah": {
+     "abdeckung": 0.2668977469670711,
+     "falsch": 0,
+     "angenommen": 154
+    }
+   },
+   "test": {
+    "angenommen": 1615,
+    "falsch": 4,
+    "rate": 0.002476780185758514,
+    "grenze95": 0.005658775287059789,
+    "abdeckung": 0.4803220035778175,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.4781666657393906,
+    "ort_p95": 2.638837807841521,
+    "feld_richtig_ohne_enthaltung": 0.9013118664281455,
+    "gefunden_sichtbar": 0.9508196721311475,
+    "ueberdeckung95": 0.929733246584255,
+    "drahtnah": {
+     "abdeckung": 0.29243937232524964,
+     "falsch": 0,
+     "angenommen": 205
+    }
+   },
+   "v_brett": {
+    "angenommen": 181,
+    "falsch": 1,
+    "rate": 0.0055248618784530384,
+    "grenze95": 0.025939690811487618,
+    "abdeckung": 0.20662100456621005,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.6012776669400915,
+    "ort_p95": 5.797801637150801,
+    "feld_richtig_ohne_enthaltung": 0.4417808219178082,
+    "gefunden_sichtbar": 0.4772727272727273,
+    "ueberdeckung95": 0.8796992481203008,
+    "drahtnah": {
+     "abdeckung": 0.24,
+     "falsch": 1,
+     "angenommen": 18
+    }
+   },
+   "v_licht": {
+    "angenommen": 29,
+    "falsch": 1,
+    "rate": 0.034482758620689655,
+    "grenze95": 0.1533920245261827,
+    "abdeckung": 0.03070175438596491,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.7290984025617752,
+    "ort_p95": 16.60860520909736,
+    "feld_richtig_ohne_enthaltung": 0.1206140350877193,
+    "gefunden_sichtbar": 0.1413793103448276,
+    "ueberdeckung95": 0.8373983739837398,
+    "drahtnah": {
+     "abdeckung": 0.16666666666666666,
+     "falsch": 0,
+     "angenommen": 4
+    }
+   },
+   "v_optik": {
+    "angenommen": 424,
+    "falsch": 2,
+    "rate": 0.0047169811320754715,
+    "grenze95": 0.014773528796571374,
+    "abdeckung": 0.46424642464246424,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.5223189954407328,
+    "ort_p95": 3.317009980939909,
+    "feld_richtig_ohne_enthaltung": 0.8866886688668867,
+    "gefunden_sichtbar": 0.9414466130884042,
+    "ueberdeckung95": 0.9329268292682927,
+    "drahtnah": {
+     "abdeckung": 0.2247191011235955,
+     "falsch": 0,
+     "angenommen": 40
+    }
+   }
+  },
+  "V6": {
+   "schwelle": "keine Schwelle hält die Grenze",
+   "kal": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 2.449403521457415,
+    "ort_p95": 17.880283831584094,
+    "feld_richtig_ohne_enthaltung": 0.6092296241161146,
+    "gefunden_sichtbar": 0.7358564182598517,
+    "ueberdeckung95": 0.7889713679745494,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "test": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 2.375466581920946,
+    "ort_p95": 18.474503374602975,
+    "feld_richtig_ohne_enthaltung": 0.6389385807990459,
+    "gefunden_sichtbar": 0.7612124961336221,
+    "ueberdeckung95": 0.7960178789110118,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_brett": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 3.7397840331328087,
+    "ort_p95": 21.49540591451517,
+    "feld_richtig_ohne_enthaltung": 0.4372146118721461,
+    "gefunden_sichtbar": 0.5645933014354066,
+    "ueberdeckung95": 0.7076271186440678,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_licht": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 5.4225953907753,
+    "ort_p95": 21.266464634678762,
+    "feld_richtig_ohne_enthaltung": 0.18311403508771928,
+    "gefunden_sichtbar": 0.24942528735632183,
+    "ueberdeckung95": 0.631336405529954,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   },
+   "v_optik": {
+    "angenommen": 0,
+    "falsch": 0,
+    "rate": null,
+    "grenze95": 1.0,
+    "abdeckung": 0.0,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 3.07906504818588,
+    "ort_p95": 18.364672192999034,
+    "feld_richtig_ohne_enthaltung": 0.6160616061606161,
+    "gefunden_sichtbar": 0.7543053960964409,
+    "ueberdeckung95": 0.6864535768645358,
+    "drahtnah": {
+     "abdeckung": 0.0,
+     "falsch": 0,
+     "angenommen": 0
+    }
+   }
+  },
+  "K": {
+   "schwelle": 0.9305794840403917,
+   "kal": {
+    "angenommen": 1149,
+    "falsch": 5,
+    "rate": 0.004351610095735422,
+    "grenze95": 0.009127789137397929,
+    "abdeckung": 0.4257536285820618,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.5183992522114454,
+    "ort_p95": 2.6618932719024975,
+    "feld_richtig_ohne_enthaltung": 0.880535913658355,
+    "gefunden_sichtbar": 0.9336714787358564,
+    "ueberdeckung95": 0.9394066025908901,
+    "drahtnah": {
+     "abdeckung": 0.23734729493891799,
+     "falsch": 0,
+     "angenommen": 136
+    }
+   },
+   "test": {
+    "angenommen": 1568,
+    "falsch": 3,
+    "rate": 0.001913265306122449,
+    "grenze95": 0.004937442798678918,
+    "abdeckung": 0.46660703637447826,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.4950094391997327,
+    "ort_p95": 2.5214773523486986,
+    "feld_richtig_ohne_enthaltung": 0.9016100178890877,
+    "gefunden_sichtbar": 0.9471079492731209,
+    "ueberdeckung95": 0.9480731548007838,
+    "drahtnah": {
+     "abdeckung": 0.2733812949640288,
+     "falsch": 0,
+     "angenommen": 190
+    }
+   },
+   "v_brett": {
+    "angenommen": 171,
+    "falsch": 1,
+    "rate": 0.005847953216374269,
+    "grenze95": 0.027440050957961117,
+    "abdeckung": 0.1952054794520548,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 1,
+     "falsch": 0,
+     "abdeckung": 0.025
+    },
+    "ort_median": 0.6291105128731146,
+    "ort_p95": 5.947668744169569,
+    "feld_richtig_ohne_enthaltung": 0.432648401826484,
+    "gefunden_sichtbar": 0.4677033492822967,
+    "ueberdeckung95": 0.8516624040920716,
+    "drahtnah": {
+     "abdeckung": 0.2571428571428571,
+     "falsch": 1,
+     "angenommen": 18
+    }
+   },
+   "v_licht": {
+    "angenommen": 25,
+    "falsch": 1,
+    "rate": 0.04,
+    "grenze95": 0.176120710604518,
+    "abdeckung": 0.02631578947368421,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.826820462095121,
+    "ort_p95": 18.235682760121552,
+    "feld_richtig_ohne_enthaltung": 0.12171052631578948,
+    "gefunden_sichtbar": 0.1425287356321839,
+    "ueberdeckung95": 0.8145161290322581,
+    "drahtnah": {
+     "abdeckung": 0.13043478260869565,
+     "falsch": 0,
+     "angenommen": 3
+    }
+   },
+   "v_optik": {
+    "angenommen": 410,
+    "falsch": 1,
+    "rate": 0.0024390243902439024,
+    "grenze95": 0.011517708480187147,
+    "abdeckung": 0.44994499449944997,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.511123247309448,
+    "ort_p95": 2.8130212421517697,
+    "feld_richtig_ohne_enthaltung": 0.8866886688668867,
+    "gefunden_sichtbar": 0.9414466130884042,
+    "ueberdeckung95": 0.9524390243902439,
+    "drahtnah": {
+     "abdeckung": 0.2111111111111111,
+     "falsch": 0,
+     "angenommen": 38
+    }
+   }
+  },
+  "K5": {
+   "schwelle": 0.9305794840403917,
+   "kal": {
+    "angenommen": 1152,
+    "falsch": 5,
+    "rate": 0.004340277777777778,
+    "grenze95": 0.009104075794628484,
+    "abdeckung": 0.42687011537030145,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.5183992522114454,
+    "ort_p95": 2.6618932719024975,
+    "feld_richtig_ohne_enthaltung": 0.880535913658355,
+    "gefunden_sichtbar": 0.9336714787358564,
+    "ueberdeckung95": 0.9394066025908901,
+    "drahtnah": {
+     "abdeckung": 0.2443280977312391,
+     "falsch": 0,
+     "angenommen": 140
+    }
+   },
+   "test": {
+    "angenommen": 1578,
+    "falsch": 3,
+    "rate": 0.0019011406844106464,
+    "grenze95": 0.0049062006979834275,
+    "abdeckung": 0.46958855098389984,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.4950094391997327,
+    "ort_p95": 2.5214773523486986,
+    "feld_richtig_ohne_enthaltung": 0.902206320810972,
+    "gefunden_sichtbar": 0.9471079492731209,
+    "ueberdeckung95": 0.9480731548007838,
+    "drahtnah": {
+     "abdeckung": 0.28489208633093527,
+     "falsch": 0,
+     "angenommen": 198
+    }
+   },
+   "v_brett": {
+    "angenommen": 170,
+    "falsch": 1,
+    "rate": 0.0058823529411764705,
+    "grenze95": 0.027599687927164298,
+    "abdeckung": 0.19406392694063926,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 1,
+     "falsch": 0,
+     "abdeckung": 0.025
+    },
+    "ort_median": 0.6291105128731146,
+    "ort_p95": 5.947668744169569,
+    "feld_richtig_ohne_enthaltung": 0.4349315068493151,
+    "gefunden_sichtbar": 0.4677033492822967,
+    "ueberdeckung95": 0.8516624040920716,
+    "drahtnah": {
+     "abdeckung": 0.2571428571428571,
+     "falsch": 1,
+     "angenommen": 18
+    }
+   },
+   "v_licht": {
+    "angenommen": 25,
+    "falsch": 1,
+    "rate": 0.04,
+    "grenze95": 0.176120710604518,
+    "abdeckung": 0.02631578947368421,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.826820462095121,
+    "ort_p95": 18.235682760121552,
+    "feld_richtig_ohne_enthaltung": 0.12280701754385964,
+    "gefunden_sichtbar": 0.1425287356321839,
+    "ueberdeckung95": 0.8145161290322581,
+    "drahtnah": {
+     "abdeckung": 0.13043478260869565,
+     "falsch": 0,
+     "angenommen": 3
+    }
+   },
+   "v_optik": {
+    "angenommen": 411,
+    "falsch": 1,
+    "rate": 0.0024330900243309003,
+    "grenze95": 0.011489812428944318,
+    "abdeckung": 0.45104510451045104,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.511123247309448,
+    "ort_p95": 2.8130212421517697,
+    "feld_richtig_ohne_enthaltung": 0.8844884488448845,
+    "gefunden_sichtbar": 0.9414466130884042,
+    "ueberdeckung95": 0.9524390243902439,
+    "drahtnah": {
+     "abdeckung": 0.21666666666666667,
+     "falsch": 0,
+     "angenommen": 39
+    }
+   }
+  },
+  "Kp": {
+   "schwelle": 0.9304943046347326,
+   "kal": {
+    "angenommen": 1142,
+    "falsch": 5,
+    "rate": 0.0043782837127845885,
+    "grenze95": 0.009183603608466128,
+    "abdeckung": 0.4231484927428359,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.5183992522114454,
+    "ort_p95": 2.6618932719024975,
+    "feld_richtig_ohne_enthaltung": 0.8809080759211017,
+    "gefunden_sichtbar": 0.9336714787358564,
+    "ueberdeckung95": 0.9394066025908901,
+    "drahtnah": {
+     "abdeckung": 0.22338568935427575,
+     "falsch": 0,
+     "angenommen": 128
+    }
+   },
+   "test": {
+    "angenommen": 1562,
+    "falsch": 3,
+    "rate": 0.0019206145966709346,
+    "grenze95": 0.004956379779470145,
+    "abdeckung": 0.4648181276088253,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.4950094391997327,
+    "ort_p95": 2.5214773523486986,
+    "feld_richtig_ohne_enthaltung": 0.9010137149672034,
+    "gefunden_sichtbar": 0.9471079492731209,
+    "ueberdeckung95": 0.9480731548007838,
+    "drahtnah": {
+     "abdeckung": 0.2633093525179856,
+     "falsch": 0,
+     "angenommen": 183
+    }
+   },
+   "v_brett": {
+    "angenommen": 168,
+    "falsch": 1,
+    "rate": 0.005952380952380952,
+    "grenze95": 0.027924599432367112,
+    "abdeckung": 0.1917808219178082,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.6291105128731146,
+    "ort_p95": 5.947668744169569,
+    "feld_richtig_ohne_enthaltung": 0.4337899543378995,
+    "gefunden_sichtbar": 0.4677033492822967,
+    "ueberdeckung95": 0.8516624040920716,
+    "drahtnah": {
+     "abdeckung": 0.21428571428571427,
+     "falsch": 1,
+     "angenommen": 15
+    }
+   },
+   "v_licht": {
+    "angenommen": 24,
+    "falsch": 0,
+    "rate": 0.0,
+    "grenze95": 0.11734615615494873,
+    "abdeckung": 0.02631578947368421,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.826820462095121,
+    "ort_p95": 18.235682760121552,
+    "feld_richtig_ohne_enthaltung": 0.12171052631578948,
+    "gefunden_sichtbar": 0.1425287356321839,
+    "ueberdeckung95": 0.8145161290322581,
+    "drahtnah": {
+     "abdeckung": 0.13043478260869565,
+     "falsch": 0,
+     "angenommen": 3
+    }
+   },
+   "v_optik": {
+    "angenommen": 409,
+    "falsch": 1,
+    "rate": 0.0024449877750611247,
+    "grenze95": 0.011545740317168861,
+    "abdeckung": 0.44884488448844884,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.511123247309448,
+    "ort_p95": 2.8130212421517697,
+    "feld_richtig_ohne_enthaltung": 0.8855885588558856,
+    "gefunden_sichtbar": 0.9414466130884042,
+    "ueberdeckung95": 0.9524390243902439,
+    "drahtnah": {
+     "abdeckung": 0.20555555555555555,
+     "falsch": 0,
+     "angenommen": 37
+    }
+   }
+  },
+  "K5p": {
+   "schwelle": 0.9305369831822135,
+   "kal": {
+    "angenommen": 1148,
+    "falsch": 5,
+    "rate": 0.004355400696864111,
+    "grenze95": 0.009135721060295001,
+    "abdeckung": 0.4253814663193152,
+    "verdeckt": {
+     "n": 124,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.5183992522114454,
+    "ort_p95": 2.6618932719024975,
+    "feld_richtig_ohne_enthaltung": 0.8809080759211017,
+    "gefunden_sichtbar": 0.9336714787358564,
+    "ueberdeckung95": 0.9394066025908901,
+    "drahtnah": {
+     "abdeckung": 0.2338568935427574,
+     "falsch": 0,
+     "angenommen": 134
+    }
+   },
+   "test": {
+    "angenommen": 1566,
+    "falsch": 3,
+    "rate": 0.0019157088122605363,
+    "grenze95": 0.004943739026670913,
+    "abdeckung": 0.4660107334525939,
+    "verdeckt": {
+     "n": 121,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.4950094391997327,
+    "ort_p95": 2.5214773523486986,
+    "feld_richtig_ohne_enthaltung": 0.9016100178890877,
+    "gefunden_sichtbar": 0.9471079492731209,
+    "ueberdeckung95": 0.9480731548007838,
+    "drahtnah": {
+     "abdeckung": 0.26906474820143883,
+     "falsch": 0,
+     "angenommen": 187
+    }
+   },
+   "v_brett": {
+    "angenommen": 170,
+    "falsch": 1,
+    "rate": 0.0058823529411764705,
+    "grenze95": 0.027599687927164298,
+    "abdeckung": 0.19406392694063926,
+    "verdeckt": {
+     "n": 40,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.6291105128731146,
+    "ort_p95": 5.947668744169569,
+    "feld_richtig_ohne_enthaltung": 0.4349315068493151,
+    "gefunden_sichtbar": 0.4677033492822967,
+    "ueberdeckung95": 0.8516624040920716,
+    "drahtnah": {
+     "abdeckung": 0.24285714285714285,
+     "falsch": 1,
+     "angenommen": 17
+    }
+   },
+   "v_licht": {
+    "angenommen": 25,
+    "falsch": 1,
+    "rate": 0.04,
+    "grenze95": 0.176120710604518,
+    "abdeckung": 0.02631578947368421,
+    "verdeckt": {
+     "n": 42,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.826820462095121,
+    "ort_p95": 18.235682760121552,
+    "feld_richtig_ohne_enthaltung": 0.12280701754385964,
+    "gefunden_sichtbar": 0.1425287356321839,
+    "ueberdeckung95": 0.8145161290322581,
+    "drahtnah": {
+     "abdeckung": 0.13043478260869565,
+     "falsch": 0,
+     "angenommen": 3
+    }
+   },
+   "v_optik": {
+    "angenommen": 410,
+    "falsch": 1,
+    "rate": 0.0024390243902439024,
+    "grenze95": 0.011517708480187147,
+    "abdeckung": 0.44994499449944997,
+    "verdeckt": {
+     "n": 38,
+     "angenommen": 0,
+     "falsch": 0,
+     "abdeckung": 0.0
+    },
+    "ort_median": 0.511123247309448,
+    "ort_p95": 2.8130212421517697,
+    "feld_richtig_ohne_enthaltung": 0.8844884488448845,
+    "gefunden_sichtbar": 0.9414466130884042,
+    "ueberdeckung95": 0.9524390243902439,
+    "drahtnah": {
+     "abdeckung": 0.2111111111111111,
+     "falsch": 0,
+     "angenommen": 38
+    }
+   }
+  }
+ },
+ "hypothesen": {
+  "H1": {
+   "wert": 1.5979841990269996,
+   "ci": [
+    1.5310526814466277,
+    1.6657010728752781
+   ],
+   "n": 2408,
+   "median": [
+    1.6166957449740145,
+    1.011709468690872
+   ],
+   "bestaetigt": true
+  },
+  "H2": {
+   "wert": 0.09076783945326225,
+   "ci": [
+    0.08294708015855443,
+    0.1001849077626134
+   ],
+   "mittel": [
+    0.216002063068091,
+    2.3797202221532854
+   ],
+   "median": [
+    0.19618192371166265,
+    1.0219950286092754
+   ],
+   "p95": [
+    0.4110895147077113,
+    14.486439411059722
+   ],
+   "ohne_kalibrierung": [
+    0,
+    2
+   ],
+   "drei_punkte": 141,
+   "bestaetigt": true
+  },
+  "H3": {
+   "wert": 1.0385572338149454,
+   "ci": [
+    1.009972564552085,
+    1.0677429015001594
+   ],
+   "n": 3056,
+   "median": [
+    0.49445949955255664,
+    0.47610231141162274
+   ],
+   "bestaetigt": false
+  },
+  "H4": {
+   "wert": 0.9480731548007838,
+   "bestaetigt": true
+  },
+  "H5": {
+   "wert": -0.0017889087656529634,
+   "von": 0.46660703637447826,
+   "auf": 0.4648181276088253,
+   "lokal": [
+    0.46958855098389984,
+    0.4660107334525939
+   ],
+   "bestaetigt": false
+  },
+  "H6": {
+   "grenze95": 0.004937442798678918,
+   "abdeckung": 0.46660703637447826,
+   "bestand": 0.0,
+   "bestaetigt": false
+  },
+  "H7": {
+   "je_verfahren": {
+    "B0-640 kalibriert": {
+     "max_abdeckung_unter_1_prozent": 0.024793388429752067,
+     "feld_richtig": 0.0743801652892562
+    },
+    "B0-nativ kalibriert": {
+     "max_abdeckung_unter_1_prozent": 0.0,
+     "feld_richtig": 0.08264462809917356
+    },
+    "V1": {
+     "max_abdeckung_unter_1_prozent": 0.04132231404958678,
+     "feld_richtig": 0.12396694214876033
+    },
+    "V2": {
+     "max_abdeckung_unter_1_prozent": 0.049586776859504134,
+     "feld_richtig": 0.10743801652892562
+    },
+    "V3": {
+     "max_abdeckung_unter_1_prozent": 0.09090909090909091,
+     "feld_richtig": 0.1652892561983471
+    },
+    "V4": {
+     "max_abdeckung_unter_1_prozent": 0.09917355371900827,
+     "feld_richtig": 0.09917355371900827
+    },
+    "V5": {
+     "max_abdeckung_unter_1_prozent": 0.05785123966942149,
+     "feld_richtig": 0.12396694214876033
+    },
+    "V6": {
+     "max_abdeckung_unter_1_prozent": 0.049586776859504134,
+     "feld_richtig": 0.18181818181818182
+    },
+    "K": {
+     "max_abdeckung_unter_1_prozent": 0.049586776859504134,
+     "feld_richtig": 0.10743801652892562
+    },
+    "K5": {
+     "max_abdeckung_unter_1_prozent": 0.049586776859504134,
+     "feld_richtig": 0.11570247933884298
+    },
+    "Kp": {
+     "max_abdeckung_unter_1_prozent": 0.049586776859504134,
+     "feld_richtig": 0.10743801652892562
+    },
+    "K5p": {
+     "max_abdeckung_unter_1_prozent": 0.049586776859504134,
+     "feld_richtig": 0.11570247933884298
+    }
+   },
+   "K_angenommen": {
+    "n": 121,
+    "angenommen": 0,
+    "falsch": 0,
+    "abdeckung": 0.0
+   },
+   "bestaetigt": true
+  },
+  "H8": {
+   "wert": 6.552255501891379,
+   "bestaetigt": false
+  },
+  "H9": {
+   "wert": 2.849295206537369,
+   "n": 1648,
+   "anteil_darts": 0.5097432725023199,
+   "bestaetigt": false
+  },
+  "H10": {
+   "grenzen": {
+    "v_brett": 0.027440050957961117,
+    "v_licht": 0.176120710604518,
+    "v_optik": 0.011517708480187147
+   },
+   "bestaetigt": false
+  }
+ },
+ "modelle": {
+  "c_B0_nativ": [
+   -4.544108056420302,
+   1.7359120032126314,
+   -0.9902471893776688,
+   3.271452514995411,
+   1.151537340145763,
+   0.2551805933984368,
+   -0.5339611532763351
+  ],
+  "c_B0_640": [
+   -2.831129913224645,
+   1.8208266781560252,
+   0.15551428482277194,
+   1.501063941811777,
+   1.0241809655237404,
+   0.667135291575867,
+   -1.4426610846596124
+  ],
+  "c_V1": [
+   -4.768971197831531,
+   1.797007960546667,
+   -0.6740494401890951,
+   2.949826143807403,
+   1.2091045048792817,
+   0.34972746617391265,
+   -0.5413464040308988
+  ],
+  "c_V2": [
+   -4.477924120809998,
+   1.688777392562007,
+   -1.0978358731322149,
+   2.981540778169246,
+   0.8390623515184179,
+   0.6448777906650979,
+   -0.6460439164160914,
+   0.5143242738726991,
+   -0.5075961863318171,
+   -0.10621290309577405
+  ],
+  "tip": [
+   -1.0485257524496556,
+   3.3869329954742797
+  ],
+  "par": [
+   0.21199954101256058,
+   0.06025817907797838
+  ],
+  "par0": -0.02443539276084893,
+  "perp": 0.41845703125,
+  "s_par": [
+   -0.9612583220292321,
+   3.0889049108357884,
+   0.14652297473691422
+  ],
+  "s_perp": [
+   -1.4997832643666191,
+   2.4460560372011018,
+   0.36035276634123736
+  ],
+  "gate": {
+   "se": 4.977148942600691,
+   "off": 3.204014614006577
+  },
+  "kV3": 11.626903174605456,
+  "kV6": 75.84484205591785,
+  "kV4": 4.2229447300903065,
+  "sB0_nativ": 1.0648463330972002,
+  "sB0_640": 2.2708671322468805
+ }
+}

@@ -1,0 +1,353 @@
+{
+ "B0-640 kalibriert": {
+  "schwelle": "keine Schwelle h\u00e4lt die Grenze",
+  "test": {
+   "angenommen": 0,
+   "falsch": 0,
+   "rate": null,
+   "grenze95": 1.0,
+   "abdeckung": 0.0,
+   "drahtnah_abdeckung": 0.0,
+   "obergrenze_gefunden": 0.6833631484794276
+  },
+  "v_brett": {
+   "angenommen": 0,
+   "falsch": 0,
+   "rate": null,
+   "grenze95": 1.0,
+   "abdeckung": 0.0,
+   "drahtnah_abdeckung": 0.0,
+   "obergrenze_gefunden": 0.3367579908675799
+  },
+  "v_licht": {
+   "angenommen": 0,
+   "falsch": 0,
+   "rate": null,
+   "grenze95": 1.0,
+   "abdeckung": 0.0,
+   "drahtnah_abdeckung": 0.0,
+   "obergrenze_gefunden": 0.32894736842105265
+  },
+  "v_optik": {
+   "angenommen": 0,
+   "falsch": 0,
+   "rate": null,
+   "grenze95": 1.0,
+   "abdeckung": 0.0,
+   "drahtnah_abdeckung": 0.0,
+   "obergrenze_gefunden": 0.6831683168316832
+  }
+ },
+ "B0-nativ kalibriert": {
+  "schwelle": "keine Schwelle h\u00e4lt die Grenze",
+  "test": {
+   "angenommen": 0,
+   "falsch": 0,
+   "rate": null,
+   "grenze95": 1.0,
+   "abdeckung": 0.0,
+   "drahtnah_abdeckung": 0.0,
+   "obergrenze_gefunden": 0.8497316636851521
+  },
+  "v_brett": {
+   "angenommen": 0,
+   "falsch": 0,
+   "rate": null,
+   "grenze95": 1.0,
+   "abdeckung": 0.0,
+   "drahtnah_abdeckung": 0.0,
+   "obergrenze_gefunden": 0.23401826484018265
+  },
+  "v_licht": {
+   "angenommen": 0,
+   "falsch": 0,
+   "rate": null,
+   "grenze95": 1.0,
+   "abdeckung": 0.0,
+   "drahtnah_abdeckung": 0.0,
+   "obergrenze_gefunden": 0.07236842105263158
+  },
+  "v_optik": {
+   "angenommen": 0,
+   "falsch": 0,
+   "rate": null,
+   "grenze95": 1.0,
+   "abdeckung": 0.0,
+   "drahtnah_abdeckung": 0.0,
+   "obergrenze_gefunden": 0.8228822882288229
+  }
+ },
+ "V1": {
+  "schwelle": 0.515625,
+  "test": {
+   "angenommen": 3030,
+   "falsch": 27,
+   "rate": 0.00891089108910891,
+   "grenze95": 0.012267729470600003,
+   "abdeckung": 0.9033989266547406,
+   "drahtnah_abdeckung": 0.992548435171386,
+   "obergrenze_gefunden": 0.9048896839594514
+  },
+  "v_brett": {
+   "angenommen": 378,
+   "falsch": 2,
+   "rate": 0.005291005291005291,
+   "grenze95": 0.01656114965835604,
+   "abdeckung": 0.4315068493150685,
+   "drahtnah_abdeckung": 0.9855072463768116,
+   "obergrenze_gefunden": 0.432648401826484
+  },
+  "v_licht": {
+   "angenommen": 107,
+   "falsch": 0,
+   "rate": 0.0,
+   "grenze95": 0.027609200166909383,
+   "abdeckung": 0.11732456140350878,
+   "drahtnah_abdeckung": 1.0,
+   "obergrenze_gefunden": 0.11732456140350878
+  },
+  "v_optik": {
+   "angenommen": 807,
+   "falsch": 7,
+   "rate": 0.008674101610904586,
+   "grenze95": 0.016230557166505746,
+   "abdeckung": 0.8877887788778878,
+   "drahtnah_abdeckung": 1.0,
+   "obergrenze_gefunden": 0.8877887788778878
+  }
+ },
+ "V5": {
+  "schwelle": 0.5341796875,
+  "test": {
+   "angenommen": 3032,
+   "falsch": 22,
+   "rate": 0.007255936675461741,
+   "grenze95": 0.010344988284738942,
+   "abdeckung": 0.9039952295766249,
+   "drahtnah_abdeckung": 0.9955290611028316,
+   "obergrenze_gefunden": 0.9048896839594514
+  },
+  "v_brett": {
+   "angenommen": 379,
+   "falsch": 2,
+   "rate": 0.005277044854881266,
+   "grenze95": 0.016517700423587158,
+   "abdeckung": 0.432648401826484,
+   "drahtnah_abdeckung": 1.0,
+   "obergrenze_gefunden": 0.432648401826484
+  },
+  "v_licht": {
+   "angenommen": 107,
+   "falsch": 0,
+   "rate": 0.0,
+   "grenze95": 0.027609200166909383,
+   "abdeckung": 0.11732456140350878,
+   "drahtnah_abdeckung": 1.0,
+   "obergrenze_gefunden": 0.11732456140350878
+  },
+  "v_optik": {
+   "angenommen": 806,
+   "falsch": 5,
+   "rate": 0.00620347394540943,
+   "grenze95": 0.012998899797483188,
+   "abdeckung": 0.8866886688668867,
+   "drahtnah_abdeckung": 0.9942857142857143,
+   "obergrenze_gefunden": 0.8877887788778878
+  }
+ },
+ "V2": {
+  "schwelle": 0.51513671875,
+  "test": {
+   "angenommen": 3037,
+   "falsch": 17,
+   "rate": 0.005597629239380968,
+   "grenze95": 0.008384437505961928,
+   "abdeckung": 0.9054859868813357,
+   "drahtnah_abdeckung": 0.997037037037037,
+   "obergrenze_gefunden": 0.90608228980322
+  },
+  "v_brett": {
+   "angenommen": 373,
+   "falsch": 2,
+   "rate": 0.005361930294906166,
+   "grenze95": 0.01678187021826536,
+   "abdeckung": 0.4257990867579909,
+   "drahtnah_abdeckung": 1.0,
+   "obergrenze_gefunden": 0.4257990867579909
+  },
+  "v_licht": {
+   "angenommen": 105,
+   "falsch": 1,
+   "rate": 0.009523809523809525,
+   "grenze95": 0.04438214017260865,
+   "abdeckung": 0.11513157894736842,
+   "drahtnah_abdeckung": 1.0,
+   "obergrenze_gefunden": 0.11513157894736842
+  },
+  "v_optik": {
+   "angenommen": 812,
+   "falsch": 7,
+   "rate": 0.008620689655172414,
+   "grenze95": 0.016130994661799267,
+   "abdeckung": 0.8932893289328933,
+   "drahtnah_abdeckung": 1.0,
+   "obergrenze_gefunden": 0.8943894389438944
+  }
+ },
+ "K": {
+  "schwelle": 0.51513671875,
+  "test": {
+   "angenommen": 2774,
+   "falsch": 14,
+   "rate": 0.005046863734679163,
+   "grenze95": 0.007878647353486957,
+   "abdeckung": 0.827072152653548,
+   "drahtnah_abdeckung": 0.9007407407407407,
+   "obergrenze_gefunden": 0.90608228980322
+  },
+  "v_brett": {
+   "angenommen": 329,
+   "falsch": 2,
+   "rate": 0.0060790273556231,
+   "grenze95": 0.01901160164017342,
+   "abdeckung": 0.3755707762557078,
+   "drahtnah_abdeckung": 0.921875,
+   "obergrenze_gefunden": 0.4257990867579909
+  },
+  "v_licht": {
+   "angenommen": 90,
+   "falsch": 1,
+   "rate": 0.011111111111111112,
+   "grenze95": 0.051625875005761206,
+   "abdeckung": 0.09868421052631579,
+   "drahtnah_abdeckung": 0.9333333333333333,
+   "obergrenze_gefunden": 0.11513157894736842
+  },
+  "v_optik": {
+   "angenommen": 741,
+   "falsch": 5,
+   "rate": 0.006747638326585695,
+   "grenze95": 0.01413490599300927,
+   "abdeckung": 0.8151815181518152,
+   "drahtnah_abdeckung": 0.8863636363636364,
+   "obergrenze_gefunden": 0.8943894389438944
+  }
+ },
+ "K5": {
+  "schwelle": 0.36962890625,
+  "test": {
+   "angenommen": 2776,
+   "falsch": 14,
+   "rate": 0.005043227665706052,
+   "grenze95": 0.00787297917244421,
+   "abdeckung": 0.8276684555754323,
+   "drahtnah_abdeckung": 0.9037037037037037,
+   "obergrenze_gefunden": 0.90608228980322
+  },
+  "v_brett": {
+   "angenommen": 329,
+   "falsch": 1,
+   "rate": 0.00303951367781155,
+   "grenze95": 0.014337259492879456,
+   "abdeckung": 0.3755707762557078,
+   "drahtnah_abdeckung": 0.921875,
+   "obergrenze_gefunden": 0.4257990867579909
+  },
+  "v_licht": {
+   "angenommen": 90,
+   "falsch": 1,
+   "rate": 0.011111111111111112,
+   "grenze95": 0.051625875005761206,
+   "abdeckung": 0.09868421052631579,
+   "drahtnah_abdeckung": 0.9333333333333333,
+   "obergrenze_gefunden": 0.11513157894736842
+  },
+  "v_optik": {
+   "angenommen": 742,
+   "falsch": 6,
+   "rate": 0.008086253369272238,
+   "grenze95": 0.015897320403058347,
+   "abdeckung": 0.8162816281628162,
+   "drahtnah_abdeckung": 0.8863636363636364,
+   "obergrenze_gefunden": 0.8943894389438944
+  }
+ },
+ "Kp": {
+  "schwelle": 0.5193588133166039,
+  "test": {
+   "angenommen": 2775,
+   "falsch": 14,
+   "rate": 0.005045045045045045,
+   "grenze95": 0.007875812243128005,
+   "abdeckung": 0.8273703041144902,
+   "drahtnah_abdeckung": 0.9022222222222223,
+   "obergrenze_gefunden": 0.90608228980322
+  },
+  "v_brett": {
+   "angenommen": 329,
+   "falsch": 2,
+   "rate": 0.0060790273556231,
+   "grenze95": 0.01901160164017342,
+   "abdeckung": 0.3755707762557078,
+   "drahtnah_abdeckung": 0.921875,
+   "obergrenze_gefunden": 0.4257990867579909
+  },
+  "v_licht": {
+   "angenommen": 90,
+   "falsch": 1,
+   "rate": 0.011111111111111112,
+   "grenze95": 0.051625875005761206,
+   "abdeckung": 0.09868421052631579,
+   "drahtnah_abdeckung": 0.9333333333333333,
+   "obergrenze_gefunden": 0.11513157894736842
+  },
+  "v_optik": {
+   "angenommen": 741,
+   "falsch": 5,
+   "rate": 0.006747638326585695,
+   "grenze95": 0.01413490599300927,
+   "abdeckung": 0.8151815181518152,
+   "drahtnah_abdeckung": 0.8863636363636364,
+   "obergrenze_gefunden": 0.8943894389438944
+  }
+ },
+ "K5p": {
+  "schwelle": 0.35597256622430773,
+  "test": {
+   "angenommen": 2776,
+   "falsch": 14,
+   "rate": 0.005043227665706052,
+   "grenze95": 0.00787297917244421,
+   "abdeckung": 0.8276684555754323,
+   "drahtnah_abdeckung": 0.9037037037037037,
+   "obergrenze_gefunden": 0.90608228980322
+  },
+  "v_brett": {
+   "angenommen": 329,
+   "falsch": 1,
+   "rate": 0.00303951367781155,
+   "grenze95": 0.014337259492879456,
+   "abdeckung": 0.3755707762557078,
+   "drahtnah_abdeckung": 0.921875,
+   "obergrenze_gefunden": 0.4257990867579909
+  },
+  "v_licht": {
+   "angenommen": 90,
+   "falsch": 1,
+   "rate": 0.011111111111111112,
+   "grenze95": 0.051625875005761206,
+   "abdeckung": 0.09868421052631579,
+   "drahtnah_abdeckung": 0.9333333333333333,
+   "obergrenze_gefunden": 0.11513157894736842
+  },
+  "v_optik": {
+   "angenommen": 742,
+   "falsch": 6,
+   "rate": 0.008086253369272238,
+   "grenze95": 0.015897320403058347,
+   "abdeckung": 0.8162816281628162,
+   "drahtnah_abdeckung": 0.8863636363636364,
+   "obergrenze_gefunden": 0.8943894389438944
+  }
+ }
+}

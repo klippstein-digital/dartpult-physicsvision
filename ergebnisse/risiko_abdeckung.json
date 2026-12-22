@@ -1,0 +1,426 @@
+{
+"kurven": [
+{
+"v": "Bestand 640",
+"c": 5,
+"r": 2.34
+},
+{
+"v": "Bestand 640",
+"c": 10,
+"r": 1.77
+},
+{
+"v": "Bestand 640",
+"c": 15,
+"r": 2.91
+},
+{
+"v": "Bestand 640",
+"c": 20,
+"r": 2.92
+},
+{
+"v": "Bestand 640",
+"c": 25,
+"r": 3.49
+},
+{
+"v": "Bestand 640",
+"c": 30,
+"r": 3.78
+},
+{
+"v": "Bestand 640",
+"c": 35,
+"r": 4.47
+},
+{
+"v": "Bestand 640",
+"c": 40,
+"r": 5.19
+},
+{
+"v": "Bestand 640",
+"c": 45,
+"r": 6.12
+},
+{
+"v": "Bestand 640",
+"c": 50,
+"r": 6.93
+},
+{
+"v": "Bestand 640",
+"c": 55,
+"r": 8.73
+},
+{
+"v": "Bestand 640",
+"c": 60,
+"r": 10.41
+},
+{
+"v": "Bestand 640",
+"c": 65,
+"r": 12.6
+},
+{
+"v": "Bestand 640",
+"c": 70,
+"r": 14.8
+},
+{
+"v": "Bestand 640",
+"c": 75,
+"r": 18.17
+},
+{
+"v": "Bestand nativ",
+"c": 5,
+"r": 5.75
+},
+{
+"v": "Bestand nativ",
+"c": 10,
+"r": 4.9
+},
+{
+"v": "Bestand nativ",
+"c": 15,
+"r": 5.18
+},
+{
+"v": "Bestand nativ",
+"c": 20,
+"r": 4.21
+},
+{
+"v": "Bestand nativ",
+"c": 25,
+"r": 4.29
+},
+{
+"v": "Bestand nativ",
+"c": 30,
+"r": 3.87
+},
+{
+"v": "Bestand nativ",
+"c": 35,
+"r": 3.73
+},
+{
+"v": "Bestand nativ",
+"c": 40,
+"r": 4.12
+},
+{
+"v": "Bestand nativ",
+"c": 45,
+"r": 4.55
+},
+{
+"v": "Bestand nativ",
+"c": 50,
+"r": 4.51
+},
+{
+"v": "Bestand nativ",
+"c": 55,
+"r": 4.82
+},
+{
+"v": "Bestand nativ",
+"c": 60,
+"r": 5.37
+},
+{
+"v": "Bestand nativ",
+"c": 65,
+"r": 5.9
+},
+{
+"v": "Bestand nativ",
+"c": 70,
+"r": 6.77
+},
+{
+"v": "Bestand nativ",
+"c": 75,
+"r": 8.08
+},
+{
+"v": "Bestand nativ",
+"c": 80,
+"r": 10.21
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 5,
+"r": 0.0
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 10,
+"r": 0.3
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 15,
+"r": 0.2
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 20,
+"r": 0.3
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 25,
+"r": 0.36
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 30,
+"r": 0.3
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 35,
+"r": 0.42
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 40,
+"r": 0.59
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 45,
+"r": 0.66
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 50,
+"r": 0.83
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 55,
+"r": 1.07
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 60,
+"r": 1.67
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 65,
+"r": 2.51
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 70,
+"r": 3.95
+},
+{
+"v": "Bestand nativ ohne Notlösung",
+"c": 75,
+"r": 6.99
+},
+{
+"v": "V1",
+"c": 5,
+"r": 0.0
+},
+{
+"v": "V1",
+"c": 10,
+"r": 0.0
+},
+{
+"v": "V1",
+"c": 15,
+"r": 0.0
+},
+{
+"v": "V1",
+"c": 20,
+"r": 0.0
+},
+{
+"v": "V1",
+"c": 25,
+"r": 0.0
+},
+{
+"v": "V1",
+"c": 30,
+"r": 0.1
+},
+{
+"v": "V1",
+"c": 35,
+"r": 0.17
+},
+{
+"v": "V1",
+"c": 40,
+"r": 0.22
+},
+{
+"v": "V1",
+"c": 45,
+"r": 0.26
+},
+{
+"v": "V1",
+"c": 50,
+"r": 0.47
+},
+{
+"v": "V1",
+"c": 55,
+"r": 0.59
+},
+{
+"v": "V1",
+"c": 60,
+"r": 0.74
+},
+{
+"v": "V1",
+"c": 65,
+"r": 1.04
+},
+{
+"v": "V1",
+"c": 70,
+"r": 1.59
+},
+{
+"v": "V1",
+"c": 75,
+"r": 2.44
+},
+{
+"v": "V1",
+"c": 80,
+"r": 3.99
+},
+{
+"v": "V1",
+"c": 85,
+"r": 7.38
+},
+{
+"v": "V1",
+"c": 90,
+"r": 14.84
+},
+{
+"v": "K",
+"c": 5,
+"r": 0.0
+},
+{
+"v": "K",
+"c": 10,
+"r": 0.0
+},
+{
+"v": "K",
+"c": 15,
+"r": 0.0
+},
+{
+"v": "K",
+"c": 20,
+"r": 0.0
+},
+{
+"v": "K",
+"c": 25,
+"r": 0.0
+},
+{
+"v": "K",
+"c": 30,
+"r": 0.0
+},
+{
+"v": "K",
+"c": 35,
+"r": 0.0
+},
+{
+"v": "K",
+"c": 40,
+"r": 0.0
+},
+{
+"v": "K",
+"c": 45,
+"r": 0.13
+},
+{
+"v": "K",
+"c": 50,
+"r": 0.3
+},
+{
+"v": "K",
+"c": 55,
+"r": 0.43
+},
+{
+"v": "K",
+"c": 60,
+"r": 0.64
+},
+{
+"v": "K",
+"c": 65,
+"r": 0.91
+},
+{
+"v": "K",
+"c": 70,
+"r": 1.22
+},
+{
+"v": "K",
+"c": 75,
+"r": 2.56
+},
+{
+"v": "K",
+"c": 80,
+"r": 4.7
+}
+],
+"grenze": {
+"Bestand 640": {
+"groesste_abdeckung_unter_1_prozent": 0.03220035778175313,
+"kleinste_rate_ab_10_prozent": 0.016901408450704224
+},
+"Bestand nativ": {
+"groesste_abdeckung_unter_1_prozent": 0.0,
+"kleinste_rate_ab_10_prozent": 0.03610411418975651
+},
+"Bestand nativ ohne Notlösung": {
+"groesste_abdeckung_unter_1_prozent": 0.5423375074537865,
+"kleinste_rate_ab_10_prozent": 0.0014970059880239522
+},
+"V1": {
+"groesste_abdeckung_unter_1_prozent": 0.6401311866428145,
+"kleinste_rate_ab_10_prozent": 0.0
+},
+"K": {
+"groesste_abdeckung_unter_1_prozent": 0.6589147286821705,
+"kleinste_rate_ab_10_prozent": 0.0
+}
+}
+}

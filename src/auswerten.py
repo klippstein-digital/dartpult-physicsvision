@@ -28,7 +28,7 @@ for v in VER:
     prod = "Produktion" in v
     b = v.replace("Produktionsregel", "kalibriert") if prod else v
     tau = None if prod else D.threshold(T[b, "kal"][0])
-    r["schwelle"] = tau
+    r["schwelle"] = tau if tau is None or np.isfinite(tau) else "keine Schwelle hält die Grenze"
     for s in ("kal", "test", "v_brett", "v_licht", "v_optik"):
         A, nt = T[b, s]
         acc = A[:, 7] == 1 if prod else A[:, 1] >= tau

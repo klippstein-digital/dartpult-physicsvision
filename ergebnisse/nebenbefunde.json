@@ -1,0 +1,14 @@
+{
+ "einheiten": {
+  "darts": 678,
+  "ausserhalb_178mm": 678,
+  "feld_richtig": 45
+ },
+ "nms": {
+  "paare": 2710,
+  "verschmolzen": 211,
+  "groesster_abstand_mm": 21.79896516342624,
+  "median_abstand_mm": 9.340564176755203
+ },
+ "endung": "For an ML Program, extension must be .mlpackage (not .mlmodel). Please see https://coremltools.readme.io/docs/unified-conversion-api#target-conversion-formats to see the difference between neuralnetwo"
+}

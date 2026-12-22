@@ -55,7 +55,7 @@ for v in ("V1", "K"):
     for q in A[(A[:, 1] >= tau) & (A[:, 2] == 0)]:
         r = test[int(q[0])]; hs = D.hits(r, v, m); h = [h for h in hs if abs(h["S"] - q[1]) < 1e-9][0]
         t = r["truth"][int(q[3])] if q[3] >= 0 else None
-        L.append(dict(seed=r["seed"], gezaehlt=h["f"], wahr=t and t["field"], sichtbar=t and t["contact_visible"], fehler_mm=float(q[5]), draht_mm=t and t["wire"], S=float(q[1]), darts=len(r["truth"])))
+        L.append(dict(seed=r["seed"], gezaehlt=h["f"], wahr=t and t["field"], sichtbar=t and t["contact_visible"], fehler_mm=None if np.isnan(q[5]) else float(q[5]), draht_mm=t and t["wire"], S=float(q[1]), darts=len(r["truth"])))
     out["fehler " + v] = L
 # (e) Klumpen: ganze Bilder ziehen
 rng = np.random.default_rng(5)

@@ -95,7 +95,7 @@
    "gezaehlt": "S1",
    "wahr": null,
    "sichtbar": null,
-   "fehler_mm": NaN,
+   "fehler_mm": null,
    "draht_mm": null,
    "S": 0.9588158441462855,
    "darts": 3
@@ -105,7 +105,7 @@
    "gezaehlt": "S7",
    "wahr": null,
    "sichtbar": null,
-   "fehler_mm": NaN,
+   "fehler_mm": null,
    "draht_mm": null,
    "S": 0.9454350163674862,
    "darts": 3
@@ -115,7 +115,7 @@
    "gezaehlt": "S4",
    "wahr": null,
    "sichtbar": null,
-   "fehler_mm": NaN,
+   "fehler_mm": null,
    "draht_mm": null,
    "S": 0.9644302900442792,
    "darts": 3
@@ -125,7 +125,7 @@
    "gezaehlt": "S19",
    "wahr": null,
    "sichtbar": null,
-   "fehler_mm": NaN,
+   "fehler_mm": null,
    "draht_mm": null,
    "S": 0.940910527886463,
    "darts": 3
@@ -137,7 +137,7 @@
    "gezaehlt": "M",
    "wahr": null,
    "sichtbar": null,
-   "fehler_mm": NaN,
+   "fehler_mm": null,
    "draht_mm": null,
    "S": 0.9423092863378666,
    "darts": 3
@@ -147,7 +147,7 @@
    "gezaehlt": "S17",
    "wahr": null,
    "sichtbar": null,
-   "fehler_mm": NaN,
+   "fehler_mm": null,
    "draht_mm": null,
    "S": 0.9339650242173096,
    "darts": 3
@@ -157,7 +157,7 @@
    "gezaehlt": "S4",
    "wahr": null,
    "sichtbar": null,
-   "fehler_mm": NaN,
+   "fehler_mm": null,
    "draht_mm": null,
    "S": 0.943484467889928,
    "darts": 3

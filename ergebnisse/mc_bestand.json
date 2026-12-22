@@ -1,0 +1,20 @@
+{
+ "4 Punkte": {
+  "rms_median_mm": 0.3940282673930177,
+  "rms_p95_mm": 0.6973949218603082,
+  "reprojektion_max_mm": 2.290122888028364e-13,
+  "falsche_felder_prozent": 2.2590000000000003
+ },
+ "4 Punkte auf dem Draht": {
+  "rms_median_mm": 0.8060525097865601,
+  "rms_p95_mm": 1.531988054130739,
+  "reprojektion_max_mm": 2.353521984622165e-13,
+  "falsche_felder_prozent": 3.7370000000000005
+ },
+ "3 Punkte + Parallelogramm": {
+  "rms_median_mm": 14.659816234491036,
+  "rms_p95_mm": 26.036479902022204,
+  "reprojektion_max_mm": 2.014214249980535e-13,
+  "falsche_felder_prozent": 38.6465
+ }
+}

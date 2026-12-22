@@ -94,4 +94,11 @@ Das ist ein **technischer** Maßstab. Er sagt nichts über Patentverletzung oder
 
 ## 9. Abweichungen vom Plan
 
-(leer bei Festschreibung)
+Alle Einträge 1–6 entstanden vor der ersten Auswertung (siehe Zeit des Commits).
+
+1. **Kein YOLOX im Vergleich.** Das Modell `DartpultYOLOX` existiert nicht. Den Bestand vertritt ein gleich großes, gleich lange trainiertes eigenes Netz. Geometrie und Annahmeregel des Bestands sind eins zu eins aus dem Swift-Code übertragen.
+2. **Konfidenz kalibriert.** Die Netzwerte werden für alle Verfahren und auch für den Bestand am Entwicklungssatz auf Trefferwahrscheinlichkeiten abgebildet. Ohne diesen Schritt wäre die Schwelle 0,75 des Bestands bedeutungslos. Das begünstigt den Bestand.
+3. **Zuordnung der 4 Kalibrierpunkte** im Bestand nutzt die Wahrheit. Verwechslungen kommen dadurch nicht vor. Auch das begünstigt den Bestand.
+4. **V5** ist als V1 plus lokale Drahtreferenz umgesetzt. Zusätzlich ausgewertet: K5 (K plus lokale Referenz), Kp (K plus Kontaktprior), K5p (beides). H6 wird wie geplant an K geprüft.
+5. **Satzgrößen:** Entwicklung 400, Kalibrierung 1200, Test 1500, Verschiebungen je 400 Bilder.
+6. **Schattenklasse:** Schwelle 0,3 statt 0,5, weil Schatten auf schwarzen Feldern kaum sichtbar sind. Das begünstigt V4.

@@ -98,52 +98,139 @@ _ANG = (np.arange(20) + 0.5) * np.pi / 10
 CROSS = np.stack([170 * np.sin(_ANG), 170 * np.cos(_ANG)], 1)
 
 
+def _icp(pk, R0, t0, lims):
+    par = np.r_[0, 0, 0, t0]
+
+    def proj(q, P=CROSS):
+        R = _rod(q[:3]) @ R0
+        X = P @ R[:, :2].T + q[3:]
+        return X[:, :2] / X[:, 2:] * 1390 + [540, 960]
+
+    for lim in lims:
+        uv = proj(par)
+        dist = np.linalg.norm(pk[:, None] - uv[None], axis=2)
+        j = dist.argmin(1)
+        ok = (dist[np.arange(len(pk)), j] < lim) & (dist.argmin(0)[j] == np.arange(len(pk)))
+        if ok.sum() < 6:
+            return None
+        A, B = CROSS[j[ok]], pk[ok]
+        f = lambda q: ((proj(q, A) - B) / 2).ravel()
+        r0 = f(par)
+        J = np.stack([(f(par + h) - r0) / h[k] for k, h in enumerate(np.diag([1e-4, 1e-4, 1e-4, 0.05, 0.05, 0.05]))], 1)
+        w = 1 / np.sqrt(1 + np.repeat((r0.reshape(-1, 2) ** 2).sum(1), 2) / 4)
+        par = par - np.linalg.lstsq(np.vstack([J * w[:, None], np.diag([1, 1, 1, 0.002, 0.002, 0.002])]), np.append(r0 * w, np.zeros(6)), rcond=None)[0]
+        if not np.all(np.isfinite(par)) or par[5] < 100:
+            return None
+    dist = np.linalg.norm(pk[:, None] - proj(par)[None], axis=2).min(0)
+    return float(np.minimum(dist, 5).sum()), int((dist < 5).sum()), _rod(par[:3]) @ R0, par[3:]
+
+
+def _conic(p):
+    """Kegelschnitt durch Punkte (kleinste Quadrate, normierte Koordinaten), als symmetrische 3×3-Matrix."""
+    m, s = p.mean(0), max(p.std(), 1e-6)
+    x, y = ((p - m) / s).T
+    c = np.linalg.svd(np.stack([x * x, x * y, y * y, x, y, np.ones_like(x)], 1))[2][-1]
+    A = np.array([[c[0], c[1] / 2, c[3] / 2], [c[1] / 2, c[2], c[4] / 2], [c[3] / 2, c[4] / 2, c[5]]])
+    N = np.array([[1 / s, 0, -m[0] / s], [0, 1 / s, -m[1] / s], [0, 0, 1]])
+    return N.T @ A @ N
+
+
+def _sampson(C, p):
+    h = np.c_[p, np.ones(len(p))]
+    g = h @ C
+    return np.abs((g * h).sum(1)) / (2 * np.hypot(g[:, 0], g[:, 1]) + 1e-12)
+
+
+def circle_pose(C, r):
+    """Lage eines Kreises mit Radius r aus seinem Bild C (Chen, Wu, Wada 2004). Zwei Lösungen je Ellipse."""
+    Q = K0.T @ C @ K0
+    w, V = np.linalg.eigh(Q)
+    if (w > 0).sum() == 1:
+        w, V = -w[::-1], V[:, ::-1]
+    if (w > 0).sum() != 2:
+        return []
+    l3, l2, l1 = w  # l1 >= l2 > 0 > l3
+    V = V[:, ::-1]
+    g, h = np.sqrt((l1 - l2) / (l1 - l3)), np.sqrt((l2 - l3) / (l1 - l3))
+    z0 = l2 * r / np.sqrt(-l1 * l3)
+    out = []
+    for s1 in (1, -1):
+        for s2 in (1, -1):
+            n = V @ np.array([s2 * g, 0, -s1 * h])
+            c = z0 * V @ np.array([s2 * (l3 / l2) * g, 0, -s1 * (l1 / l2) * h])
+            if c[2] < 0:
+                c, n = -c, -n
+            if n[2] > 0:
+                n = -n  # Brettnormale zeigt zur Kamera
+            out.append((n, c))
+    return out
+
+
 def start_pose(peaks, conf):
-    """Lage des Bretts aus den gefundenen Drahtkreuzen: Zuordnung und Ausgleich im Wechsel, 20 liegt im Bild oben."""
+    """Lage des Bretts aus den Drahtkreuzen: robuste Ellipse, geschlossene Kreislage, Drehlage aus dem 18-Grad-Raster.
+    Das Raster wiederholt sich alle 18 Grad. Aufgelöst wird das über die Annahme, dass die 20 im Bild oben liegt."""
     if len(peaks) < 8:
         return None
-    pk = peaks[np.argsort(-conf)[:26]]
-    med = np.median(pk, 0)
-    span = np.percentile(np.linalg.norm(pk - med, axis=1), 85)
-    D = 1390 * 170 / max(span, 20)
+    o = np.argsort(-conf)[:30]
+    pk, cf = peaks[o], conf[o]
+    rng = np.random.default_rng(0)
     best = None
-    for az in (-45, -25, 25, 45):
-        for el in (0, 15):
-            a, e = np.radians(az), np.radians(el)
-            O = np.array([np.sin(a) * np.cos(e), np.sin(e), np.cos(a) * np.cos(e)])
-            z = -O
-            x = np.cross(z, [0, 1, 0]); x /= np.linalg.norm(x)
-            R0 = np.stack([x, np.cross(z, x), z])
-            par = np.array([0, 0, 0, (med[0] - 540) / 1390 * D, (med[1] - 960) / 1390 * D, D])
+    pr = np.sqrt(cf) / np.sqrt(cf).sum()
+    for _ in range(400):
+        C = _conic(pk[rng.choice(len(pk), 5, replace=False, p=pr)])
+        if np.linalg.det(C[:2, :2]) <= 0:
+            continue
+        inl = _sampson(C, pk) < 2.5
+        v = cf[inl].sum()
+        if best is None or v > best[0]:
+            best = (v, inl)
+    if best is None or best[1].sum() < 8:
+        return None
+    inl = best[1]
+    for _ in range(3):
+        C = _conic(pk[inl])
+        inl = _sampson(C, pk) < 2.5
+        if inl.sum() < 8:
+            return None
+    ray = np.c_[(pk[inl] - [540, 960]) / 1390, np.ones(inl.sum())]
+    sol = []
+    for n, c in circle_pose(C, 170.0):
+        y = np.cross([1.0, 0, 0], n)  # Brettsenkrechte ohne Verrollung: kein Anteil in Bildzeilenrichtung
+        y /= -np.sign(y[1]) * np.linalg.norm(y)
+        x = np.cross(y, n)  # rechtshändig: x × y = n
+        P = ray * ((n @ c) / (ray @ n))[:, None] - c
+        rad = np.linalg.norm(P, axis=1)
+        a = np.arctan2(P @ x, P @ y)
+        m = np.mean(np.exp(1j * 20 * a))
+        off = np.angle(m) / 20 - np.pi / 20  # Grenzen liegen bei 9 + 18 k Grad
+        off = (off + np.pi / 20) % (np.pi / 10) - np.pi / 20
+        sol.append((abs(m) - np.std(rad) / 170, off, x, y, n, c))
+    if not sol:
+        return None
+    res = None
+    for q, off, x, y, n, c in sorted(sol, key=lambda t: -t[0])[:2]:
+        co, si = np.cos(off), np.sin(off)
+        # Brett um off im Uhrzeigersinn drehen
+        R = np.column_stack([co * x - si * y, si * x + co * y, n])
+        s = _icp(pk, R, c, (12, 8, 6, 6))
+        if s is not None and (res is None or s[0] < res[0]):
+            res = s
+    if res is None or res[1] < 9:
+        return None
+    return K0 @ np.column_stack([res[2][:, 0], res[2][:, 1], res[3]])
 
-            def proj(q, P=CROSS):
-                R = _rod(q[:3]) @ R0
-                X = P @ R[:, :2].T + q[3:]
-                return X[:, :2] / X[:, 2:] * 1390 + [540, 960]
 
-            for it in range(7):
-                uv = proj(par)
-                dist = np.linalg.norm(pk[:, None] - uv[None], axis=2)
-                j = dist.argmin(1)
-                lim = [60, 45, 30, 20, 12, 8, 6][it]
-                ok = (dist[np.arange(len(pk)), j] < lim) & (dist.argmin(0)[j] == np.arange(len(pk)))
-                if ok.sum() < 6:
-                    break
-                A, B = CROSS[j[ok]], pk[ok]
-                f = lambda q: ((proj(q, A) - B) / 2).ravel()
-                r0 = f(par)
-                J = np.stack([(f(par + h) - r0) / h[k] for k, h in enumerate(np.diag([1e-4, 1e-4, 1e-4, 0.05, 0.05, 0.05]))], 1)
-                w = 1 / np.sqrt(1 + np.repeat((r0.reshape(-1, 2) ** 2).sum(1), 2) / 4)
-                par = par - np.linalg.lstsq(np.vstack([J * w[:, None], np.diag([1, 1, 1, 0.002, 0.002, 0.002])]), np.append(r0 * w, np.zeros(6)), rcond=None)[0]
-            else:
-                uv = proj(par)
-                dist = np.linalg.norm(pk[:, None] - uv[None], axis=2)
-                inl = (dist.min(0) < 5).sum()
-                cost = np.minimum(dist.min(0), 5).sum()
-                if best is None or cost < best[0]:
-                    R = _rod(par[:3]) @ R0
-                    best = (cost, inl, K0 @ np.column_stack([R[:, 0], R[:, 1], par[3:]]))
-    return None if best is None or best[1] < 8 else best[2]
+def colour_parity(img, x0, y0, q):
+    """Unabhängige Prüfung der Drehlage: Triple und Doppel müssen abwechselnd rot (20, 18, ...) und grün sein. Erwartet > 0."""
+    a = np.arange(20) * np.pi / 10
+    v = []
+    for r in (103.0, 166.0):
+        uv = project_h(q, np.stack([r * np.sin(a), r * np.cos(a)], 1))
+        c = bilinear(img.astype(np.float32), uv[:, 0] - x0, uv[:, 1] - y0)
+        v.append((c[:, 0] - c[:, 1]) / (c[:, 0] + c[:, 1] + 1))
+    v = np.concatenate(v)
+    v = v - np.median(v)
+    return float(np.mean(np.sign(v) * np.tile([1, -1], 20)))
 
 
 # ---------- Profilmodell Stufe + Steg ----------

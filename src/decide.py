@@ -108,6 +108,56 @@ def fit_sigma(E, F):
     return minimize(f, b0, method="Nelder-Mead", options=dict(maxiter=4000, xatol=1e-4, fatol=1e-6)).x
 
 
+def conf_model(P, y):
+    """Netzwert -> Wahrscheinlichkeit, dass dort wirklich ein Dart steckt (logistische Kalibrierung)."""
+    x = np.log(np.clip(P, 1e-4, 1 - 1e-6) / (1 - np.clip(P, 1e-4, 1 - 1e-6)))
+    f = lambda b: np.mean(np.logaddexp(0, -(2 * y - 1) * (b[0] + b[1] * x))) + 1e-4 * b @ b
+    return minimize(f, [0.0, 1.0], method="BFGS").x
+
+
+def calib(b, p):
+    p = np.clip(p, 1e-4, 1 - 1e-6)
+    return 1 / (1 + np.exp(-(b[0] + b[1] * np.log(p / (1 - p)))))
+
+
+def apply_conf(recs, m):
+    """Kalibrierte Konfidenz in alle Rohmessungen eintragen (einmal je Satz)."""
+    for r in recs:
+        for k in ("B0_nativ", "B0_640"):
+            b = r[k]
+            c = calib(m["c_" + k], np.asarray(b["conf_roh"])) if len(b["conf_roh"]) else np.zeros(0)
+            o = np.argsort(-c)[:3]
+            o = o[c[o] >= 0.25]  # wie im Bestand: Schwelle 0,25, höchstens drei Spitzen
+            b["tips"], b["conf"] = np.asarray(b["tips_roh"])[o].reshape(-1, 2), c[o]
+        for k in ("V1", "V2"):
+            for d in r.get(k, []):
+                d["conf"] = float(calib(m["c_" + k], d["conf_roh"]))
+
+
+def raw_conf(recs):
+    for r in recs:
+        for k in ("B0_nativ", "B0_640"):
+            r[k]["conf_roh"], r[k]["tips_roh"] = r[k]["conf"], r[k]["tips"]
+        for k in ("V1", "V2"):
+            for d in r.get(k, []):
+                d["conf_roh"] = d["conf"]
+
+
+def train_conf(dev):
+    m = {}
+    for k in ("B0_nativ", "B0_640", "V1", "V2"):
+        P, y = [], []
+        for r in dev:
+            t = np.array([q["uv"] for q in r["truth"] if k != "V2" or q["contact_visible"]]).reshape(-1, 2)
+            L = list(zip(r[k]["tips_roh"], r[k]["conf_roh"])) if k.startswith("B0") else [(d["uv"], d["conf_roh"]) for d in r.get(k, [])]
+            for uv, c in L:
+                P.append(c); y.append(len(t) > 0 and np.min(np.linalg.norm(t - uv, axis=1)) < 6)
+        m["c_" + k] = conf_model(np.array(P), np.array(y, float))
+        c = calib(m["c_" + k], np.array(P))
+        print("Konfidenz", k, "n", len(P), "echt %.2f" % np.mean(y), {"%.1f" % a: (int(((c >= a) & (c < a + 0.2)).sum()), round(float(np.mean(np.array(y)[(c >= a) & (c < a + 0.2)])), 2) if ((c >= a) & (c < a + 0.2)).any() else None) for a in (0, 0.2, 0.4, 0.6, 0.8)})
+    return m
+
+
 def nearest(uv, truth, lim):
     if not truth:
         return None
@@ -126,7 +176,9 @@ def axis_feats(d):
 
 
 def train_models(dev):
-    m = {}
+    raw_conf(dev)
+    m = train_conf(dev)
+    apply_conf(dev, m)
     E, F = [], []
     for r in dev:
         for d in r.get("V1", []):

@@ -211,9 +211,12 @@ static void board_color(const Scene *sc, double x, double y, double *c) {
         for (int k = 0; k < 3; k++) c[k] = c[k]*(1-fd) + fd*(0.6*m + 0.10);
     }
     int gx = (int)floor(x/3), gy = (int)floor(y/3);
-    double hot = exp(-((x*x) + (y-103)*(y-103))/(2*28*28.0)) + 0.6*exp(-(x*x + y*y)/(2*22*22.0)) + 0.25;
+    double hot = -1; // Einstichdichte, nur bei Bedarf berechnet
     for (int ix = gx-1; ix <= gx+1; ix++) for (int iy = gy-1; iy <= gy+1; iy++) {
-        if (hash2(ix, iy, sd+3) < sc->hole*hot) {
+        double hh = hash2(ix, iy, sd+3);
+        if (hh >= sc->hole*1.85) continue;
+        if (hot < 0) hot = exp(-((x*x) + (y-103)*(y-103))/(2*28*28.0)) + 0.6*exp(-(x*x + y*y)/(2*22*22.0)) + 0.25;
+        if (hh < sc->hole*hot) {
             double hx = (ix + hash2(ix, iy, sd+4))*3, hy = (iy + hash2(ix, iy, sd+6))*3;
             double rr = 0.45 + 0.55*hash2(ix, iy, sd+7);
             if ((x-hx)*(x-hx) + (y-hy)*(y-hy) < rr*rr) g *= 0.42;

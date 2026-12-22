@@ -18,7 +18,9 @@ class Maps:
     def __init__(self, o, x0, y0, sx=1.0, sy=1.0):
         e = np.exp(o[..., :5] - o[..., :5].max(-1, keepdims=True))
         self.seg = (e / e.sum(-1, keepdims=True)).astype(np.float32)
-        self.vis, self.tip, self.cross = (sigmoid(o[..., k]).astype(np.float32) for k in (5, 6, 7))
+        # Im Training zählen Treffer 26-fach. p / (26 - 25 p) nimmt die Gewichtung heraus und schärft die Karte für die Subpixel-Lage.
+        # Die Konfidenz selbst wird erst in Stufe 2 am Entwicklungssatz kalibriert.
+        self.vis, self.tip, self.cross = ((lambda p: p / (26 - 25 * p))(sigmoid(o[..., k])).astype(np.float32) for k in (5, 6, 7))
         self.dir = o[..., 8:10].astype(np.float32)
         self.x0, self.y0, self.sx, self.sy = x0, y0, sx, sy
 
@@ -37,7 +39,8 @@ _Q = np.stack([np.ones(25), _gx.ravel(), _gy.ravel(), _gx.ravel() ** 2, _gy.rave
 
 
 def peaks(h, thr, nms):
-    """Maxima mit Subpixel-Lage aus einer Parabel an log(h), dazu die Krümmung als Schärfemaß."""
+    """Maxima mit Subpixel-Lage aus einer Parabel an log(h). Rückgabe: x, y, Netzwert (0..1), Krümmung als Schärfemaß."""
+    thr = thr / (26 - 25 * thr)
     k = 2 * int(nms) + 1
     m = (h >= thr) & (h >= cv2.dilate(h, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))))
     out = []
@@ -50,7 +53,7 @@ def peaks(h, thr, nms):
         d = np.zeros(2)
         if np.linalg.det(A) > 1e-9 and A[0, 0] < 0:
             d = np.clip(-np.linalg.solve(A, c[1:3]), -1, 1)
-        out.append((x + d[0], y + d[1], float(h[y, x]), float(np.sqrt(max(np.linalg.det(A), 0)))))
+        out.append((x + d[0], y + d[1], float(26 * h[y, x] / (1 + 25 * h[y, x])), float(np.sqrt(max(np.linalg.det(A), 0)))))
     out.sort(key=lambda t: -t[2])
     keep = []
     for t in out:
@@ -325,7 +328,7 @@ def shadow_cross(M: Maps, b, rng):
     R = int(95 * sc)
     c = m + (b["b0"] - 15 * sc) * a
     xa, xb, ya, yb = max(0, int(c[0]) - R), min(P.shape[1], int(c[0]) + R), max(0, int(c[1]) - R), min(P.shape[0], int(c[1]) + R)
-    yy, xx = np.nonzero(P[ya:yb, xa:xb] > 0.5)
+    yy, xx = np.nonzero(P[ya:yb, xa:xb] > 0.3)  # Schatten sind schwach, daher niedrigere Schwelle
     if len(xx) < 40 * sc:
         return None
     q = np.stack([xx + xa, yy + ya], 1).astype(float)
@@ -374,15 +377,15 @@ def shadow_cross(M: Maps, b, rng):
 def extract(im, x0, y0, M: Maps, ML: Maps, dims, radii, cal_true, seed):
     """Alle Rohmessungen eines Bildes. cal_true dient nur der Zuordnung der 4 Kalibrierpunkte des Bestands (zu dessen Gunsten)."""
     out = {}
-    X = peaks(M.cross, 0.2, 5)
-    XL = peaks(ML.cross, 0.2, 3)
+    X = peaks(M.cross, 0.3, 5)
+    XL = peaks(ML.cross, 0.3, 3)
     for tag, mp, pk, nms in (("nativ", M, X, 8), ("640", ML, XL, 8)):
         uv = mp.native(pk[:, :2]) if len(pk) else np.zeros((0, 2))
         pts = []
         for c in cal_true:
             d = np.linalg.norm(uv - c, axis=1) if len(uv) else np.array([99.0])
             pts.append(uv[d.argmin()] if d.min() < 12 else None)
-        tp = peaks(mp.tip, 0.25, nms)[:3]
+        tp = peaks(mp.tip, 0.3, nms)[:8]  # Schwelle 0,25 und höchstens 3 Spitzen folgen in Stufe 2 nach der Kalibrierung
         out["B0_" + tag] = dict(H=G.swift_calibration(pts), ncal=sum(p is not None for p in pts), tips=mp.native(tp[:, :2]), conf=tp[:, 2], pts=pts)
     fit = None
     if len(X):
@@ -392,6 +395,11 @@ def extract(im, x0, y0, M: Maps, ML: Maps, dims, radii, cal_true, seed):
                 fit = G.ring_fit(im, x0, y0, H0, M.seg[..., 0] + M.seg[..., 4])
             except np.linalg.LinAlgError:
                 fit = None
+    if fit is not None:
+        fit["farbe"] = G.colour_parity(im, x0, y0, fit["q"])
+        if fit["farbe"] < 0.3:  # Brett verdreht zugeordnet: lieber keine Geometrie als eine falsche
+            fit = None
+            out["farbe_verworfen"] = True
     out["fit"] = fit
     if fit is None:
         return out
@@ -399,10 +407,10 @@ def extract(im, x0, y0, M: Maps, ML: Maps, dims, radii, cal_true, seed):
     pose = Pose(q)
     det = lambda xy: float(np.sqrt(abs(np.linalg.det(np.stack([(G.project_h(q, xy + d) - G.project_h(q, xy))[0] for d in (np.array([[1.0, 0]]), np.array([[0, 1.0]]))])))))
     sc0 = det(np.zeros((1, 2)))
-    tp = peaks(M.tip, 0.2, 4)
+    tp = peaks(M.tip, 0.3, 4)[:12]
     out["V1"] = [dict(uv=M.native(t[:2]), conf=t[2], curv=t[3]) for t in tp]
     out["V2"] = []
-    for t in peaks(M.vis, 0.15, 4):
+    for t in peaks(M.vis, 0.3, 4)[:12]:
         ax = contact_axis(M, t[:2], sc0)
         if ax is not None:
             ax["base"] = contact_ellipse(pose, q, M.native(t[:2]), ax["a"])

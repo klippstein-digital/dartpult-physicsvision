@@ -9,12 +9,12 @@ import data, methods, net
 import scene as S
 
 SETS = {  # Name: (Startwert, Anzahl, Bereich) – disjunkte Zufallsbereiche, Training liegt bei 5/6 Mio.
-    "dev": (100_000, 500, "grund"),
-    "kal": (200_000, 1500, "grund"),
-    "test": (300_000, 1800, "grund"),
-    "v_brett": (400_000, 450, "brett"),
-    "v_licht": (500_000, 450, "licht"),
-    "v_optik": (600_000, 450, "optik"),
+    "dev": (100_000, 400, "grund"),
+    "kal": (200_000, 1200, "grund"),
+    "test": (300_000, 1500, "grund"),
+    "v_brett": (400_000, 400, "brett"),
+    "v_licht": (500_000, 400, "licht"),
+    "v_optik": (600_000, 400, "optik"),
 }
 fwd = jax.jit(net.forward)
 
@@ -22,7 +22,7 @@ fwd = jax.jit(net.forward)
 def run_net(p, im, m):
     h, w = im.shape[:2]
     H, W = -(-h // m) * m, -(-w // m) * m
-    x = np.pad(im, ((0, H - h), (0, W - w), (0, 0)), mode="edge")
+    x = np.pad(im, ((0, H - h), (0, W - w), (0, 0)), mode="reflect")
     return np.asarray(fwd(p, jnp.asarray(x[None], jnp.float32)))[0, :h, :w]
 
 

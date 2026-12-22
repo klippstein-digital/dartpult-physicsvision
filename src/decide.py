@@ -15,8 +15,9 @@ from scene import RING
 DATA = "/home/claude/pv_data"
 NU = 5  # Freiheitsgrade der schweren Ränder
 NS = 2048
-_u = np.clip(qmc.Sobol(40, seed=3).random(NS), 1e-6, 1 - 1e-6)
+_u = np.clip(qmc.Sobol(66, seed=3).random(NS), 1e-6, 1 - 1e-6)
 Z = norm.ppf(_u[:, :39])
+ZT = norm.ppf(_u[:, 40:66])  # unabhängig davon: Fertigungstoleranz der 6 Ringe und 20 Drähte
 from scipy.stats import chi2
 
 TS = np.sqrt(NU / chi2.ppf(_u[:, 39], NU))  # macht aus Normal- t-verteilte Bildfehler
@@ -64,8 +65,8 @@ def posterior(fit, c, S_img, Jt, Jh, local=False, prior=False):
         rings = RING + fit["delta_r"] + dT[:, 9:15]
         dth = fit["delta_t"] + dT[:, 15:35]
     else:
-        rings = RING + dT[:, 9:15] * 0 + TOL_R * Z[:, 9:15] * np.array([0.4, 0.5, 1, 1, 1, 1])
-        dth = TOL_T * Z[:, 15:35]
+        rings = RING + TOL_R * ZT[:, :6] * np.array([0.4, 0.5, 1, 1, 1, 1])
+        dth = TOL_T * ZT[:, 6:]
     r = np.hypot(X[:, 0], X[:, 1])
     ring = (r[:, None] > rings).sum(1)
     st = np.pi / 10
@@ -83,7 +84,7 @@ def posterior(fit, c, S_img, Jt, Jh, local=False, prior=False):
     k = int(p.argmax())
     m = code == k
     j = int(np.nonzero(m)[0][0])
-    return G.names([ring[j]], [sec[j]])[0], float(p[k] / p.sum()), X
+    return G.names([ring[j]], [sec[j]])[0], float(p[k] / p.sum()), X, float(w.mean())
 
 
 def iso_posterior(c, sd):
@@ -108,30 +109,32 @@ def fit_sigma(E, F):
     return minimize(f, b0, method="Nelder-Mead", options=dict(maxiter=4000, xatol=1e-4, fatol=1e-6)).x
 
 
-def conf_model(P, y):
-    """Netzwert -> Wahrscheinlichkeit, dass dort wirklich ein Dart steckt (logistische Kalibrierung)."""
-    x = np.log(np.clip(P, 1e-4, 1 - 1e-6) / (1 - np.clip(P, 1e-4, 1 - 1e-6)))
-    f = lambda b: np.mean(np.logaddexp(0, -(2 * y - 1) * (b[0] + b[1] * x))) + 1e-4 * b @ b
-    return minimize(f, [0.0, 1.0], method="BFGS").x
-
-
-def calib(b, p):
+def feats(p, body):
     p = np.clip(p, 1e-4, 1 - 1e-6)
-    return 1 / (1 + np.exp(-(b[0] + b[1] * np.log(p / (1 - p)))))
+    return np.r_[1.0, np.log(p / (1 - p)), body]
 
 
-def apply_conf(recs, m):
-    """Kalibrierte Konfidenz in alle Rohmessungen eintragen (einmal je Satz)."""
-    for r in recs:
-        for k in ("B0_nativ", "B0_640"):
-            b = r[k]
-            c = calib(m["c_" + k], np.asarray(b["conf_roh"])) if len(b["conf_roh"]) else np.zeros(0)
-            o = np.argsort(-c)[:3]
-            o = o[c[o] >= 0.25]  # wie im Bestand: Schwelle 0,25, höchstens drei Spitzen
-            b["tips"], b["conf"] = np.asarray(b["tips_roh"])[o].reshape(-1, 2), c[o]
-        for k in ("V1", "V2"):
-            for d in r.get(k, []):
-                d["conf"] = float(calib(m["c_" + k], d["conf_roh"]))
+def conf_model(X, y):
+    """Netzwert und Pfeilkörper -> Wahrscheinlichkeit, dass dort wirklich ein Dart steckt (logistische Kalibrierung)."""
+    f = lambda b: np.mean(np.logaddexp(0, -(2 * y - 1) * (X @ b))) + 1e-3 * b[1:] @ b[1:]
+    return minimize(f, np.zeros(X.shape[1]), method="BFGS").x
+
+
+def calib(b, X):
+    return 1 / (1 + np.exp(-np.clip(X @ b, -30, 30)))
+
+
+def on_board(r, uv):
+    """Punkte auf Zahlenring und Wand entfallen für alle Verfahren (Bestand: Filter bei 175 mm)."""
+    if r["fit"] is not None:
+        return np.hypot(*G.to_board(r["fit"]["q"], uv)[0]) < 185
+    return True
+
+
+def items(r, k):
+    if k.startswith("B0"):
+        return [(uv, c, b) for uv, c, b in zip(r[k]["tips_roh"], r[k]["conf_roh"], r[k]["body"]) if on_board(r, uv)]
+    return [(d["uv"], d["conf_roh"], d["body"]) for d in r.get(k, []) if on_board(r, d["uv"])]
 
 
 def raw_conf(recs):
@@ -146,16 +149,44 @@ def raw_conf(recs):
 def train_conf(dev):
     m = {}
     for k in ("B0_nativ", "B0_640", "V1", "V2"):
-        P, y = [], []
+        X, y = [], []
         for r in dev:
             t = np.array([q["uv"] for q in r["truth"] if k != "V2" or q["contact_visible"]]).reshape(-1, 2)
-            L = list(zip(r[k]["tips_roh"], r[k]["conf_roh"])) if k.startswith("B0") else [(d["uv"], d["conf_roh"]) for d in r.get(k, [])]
-            for uv, c in L:
-                P.append(c); y.append(len(t) > 0 and np.min(np.linalg.norm(t - uv, axis=1)) < 6)
-        m["c_" + k] = conf_model(np.array(P), np.array(y, float))
-        c = calib(m["c_" + k], np.array(P))
-        print("Konfidenz", k, "n", len(P), "echt %.2f" % np.mean(y), {"%.1f" % a: (int(((c >= a) & (c < a + 0.2)).sum()), round(float(np.mean(np.array(y)[(c >= a) & (c < a + 0.2)])), 2) if ((c >= a) & (c < a + 0.2)).any() else None) for a in (0, 0.2, 0.4, 0.6, 0.8)})
+            for uv, c, b in items(r, k):
+                X.append(feats(c, b)); y.append(len(t) > 0 and np.min(np.linalg.norm(t - uv, axis=1)) < 6)
+        X, y = np.array(X), np.array(y, float)
+        m["c_" + k] = conf_model(X, y)
+        c = calib(m["c_" + k], X)
+        print("Echtheit", k, "n", len(y), "echt %.2f" % y.mean(), {"%.1f-%.1f" % (a, b): (int(((c >= a) & (c < b)).sum()), round(float(y[(c >= a) & (c < b)].mean()), 2) if ((c >= a) & (c < b)).any() else None) for a, b in ((0, .1), (.1, .5), (.5, .9), (.9, .98), (.98, 1.01))})
     return m
+
+
+def apply_conf(recs, m):
+    """Kalibrierte Konfidenz in alle Rohmessungen eintragen (einmal je Satz)."""
+    for r in recs:
+        for k in ("B0_nativ", "B0_640"):
+            it = items(r, k)
+            c = np.array([calib(m["c_" + k], feats(q[1], q[2])) for q in it])
+            o = np.argsort(-c)[:3] if len(c) else np.zeros(0, int)
+            o = o[c[o] >= 0.25] if len(c) else o  # wie im Bestand: Schwelle 0,25, höchstens drei Spitzen
+            r[k]["tips"], r[k]["conf"] = np.array([it[i][0] for i in o]).reshape(-1, 2), c[o] if len(c) else c
+        for k in ("V1", "V2"):
+            L = r.get(k, [])
+            for d in L:
+                d["conf"] = float(calib(m["c_" + k], feats(d["conf_roh"], d["body"]))) if on_board(r, d["uv"]) else 0.0
+            # Ein Pfeil hat nur einen Kontakt: Punkte auf derselben Achse konkurrieren, der glaubwürdigste bleibt
+            L.sort(key=lambda d: -d["conf"])
+            keep = []
+            for d in L:
+                dup = False
+                for e in keep:
+                    if d["axis"] is None or e["axis"] is None:
+                        continue
+                    a, v = e["axis"]["a"], d["uv"] - e["uv"]
+                    dup |= a @ d["axis"]["a"] > 0.97 and abs(v @ [-a[1], a[0]] - e["axis"]["off"]) < 3 and abs(v @ a) < 60
+                if not dup:
+                    keep.append(d)
+            r[k] = keep
 
 
 def nearest(uv, truth, lim):
@@ -268,12 +299,14 @@ def hits(r, v, m):
     if v in ("V1", "V5"):
         for d in r["V1"]:
             c, Jp, Jt, Jh = lin(fit, d["uv"])
-            if np.hypot(*c) > 230:
+            if np.hypot(*c) > 185 or d["conf"] < 0.1:
                 continue
-            f, p, X = posterior(fit, c, Jp * np.exp(np.clip(feat1(d) @ m["tip"], -4, 4)), Jt, Jh, local=v == "V5")
+            f, p, X, _ = posterior(fit, c, Jp * np.exp(np.clip(feat1(d) @ m["tip"], -4, 4)), Jt, Jh, local=v == "V5")
             out.append(dict(x=c[0], y=c[1], f=f, S=p * d["conf"], X=X))
     elif v in ("V2", "K", "K5", "K5p", "Kp"):
         for d in r["V2"]:
+            if d["conf"] < 0.1:
+                continue
             a = d["axis"]
             gate = a is not None
             if a is None:
@@ -289,28 +322,31 @@ def hits(r, v, m):
                 gate = (np.isfinite(se) and abs(se) <= g["se"] and abs(a["off"]) <= g["off"] and a["run"] >= 2 and d["conf"] >= 0.4
                         and a["aniso"] >= 8 and fit["n"] >= 250 and fit["chi"] <= 8)
             c, Jp, Jt, Jh = lin(fit, uv)
-            if np.hypot(*c) > 230:
+            if np.hypot(*c) > 185:
                 continue
-            f, p, X = posterior(fit, c, Jp @ L, Jt, Jh, local="5" in v, prior="p" in v)
-            out.append(dict(x=c[0], y=c[1], f=f, S=p * d["conf"] if (v == "V2" or gate) else 0.0, X=X, gate=gate))
+            f, p, X, wm = posterior(fit, c, Jp @ L, Jt, Jh, local="5" in v, prior="p" in v)
+            k = d["conf"]
+            if "p" in v:  # Liegt die Messung fast ganz im Draht, ist sie eher ein Scheinpunkt als ein Dart (Satz von Bayes)
+                k = k * wm / (k * wm + 1 - k + 1e-12)
+            out.append(dict(x=c[0], y=c[1], f=f, S=p * k if (v == "V2" or gate) else 0.0, X=X, gate=gate))
     elif v in ("V3", "V6"):
         for d in r[v]:
             c = d["x"][:2]
-            if np.hypot(*c) > 230:
+            if np.hypot(*c) > 185:
                 continue
             uv = G.project_h(fit["q"], c[None])[0]
             _, Jp, Jt, Jh = lin(fit, uv)
             L = np.linalg.cholesky(d["cov"][:2, :2] * m["k" + v] + 0.05**2 * np.eye(2))
-            f, p, X = posterior(fit, c, L, Jt, Jh)
+            f, p, X, _ = posterior(fit, c, L, Jt, Jh)
             out.append(dict(x=c[0], y=c[1], f=f, S=p, X=X))
     elif v == "V4":
         for d in r["V4"]:
             a = d["a"]; n = np.array([-a[1], a[0]])
             c, Jp, Jt, Jh = lin(fit, d["uv"])
-            if np.hypot(*c) > 230:
+            if np.hypot(*c) > 185:
                 continue
             L = np.stack([a * m["kV4"] * np.hypot(d["sd_line"] / np.sin(np.radians(d["ang"])), 0.3), n * 0.35], 1)
-            f, p, X = posterior(fit, c, Jp @ L, Jt, Jh)
+            f, p, X, _ = posterior(fit, c, Jp @ L, Jt, Jh)
             out.append(dict(x=c[0], y=c[1], f=f, S=p, X=X, ang=d["ang"]))
     return out
 

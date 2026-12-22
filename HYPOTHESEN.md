@@ -94,7 +94,7 @@ Das ist ein **technischer** Maßstab. Er sagt nichts über Patentverletzung oder
 
 ## 9. Abweichungen vom Plan
 
-Alle Einträge 1–6 entstanden vor der ersten Auswertung (siehe Zeit des Commits).
+Alle Einträge entstanden vor der ersten Auswertung von Kalibrier- und Testsatz (siehe Zeit der Commits).
 
 1. **Kein YOLOX im Vergleich.** Das Modell `DartpultYOLOX` existiert nicht. Den Bestand vertritt ein gleich großes, gleich lange trainiertes eigenes Netz. Geometrie und Annahmeregel des Bestands sind eins zu eins aus dem Swift-Code übertragen.
 2. **Konfidenz kalibriert.** Die Netzwerte werden für alle Verfahren und auch für den Bestand am Entwicklungssatz auf Trefferwahrscheinlichkeiten abgebildet. Ohne diesen Schritt wäre die Schwelle 0,75 des Bestands bedeutungslos. Das begünstigt den Bestand.
@@ -102,3 +102,6 @@ Alle Einträge 1–6 entstanden vor der ersten Auswertung (siehe Zeit des Commit
 4. **V5** ist als V1 plus lokale Drahtreferenz umgesetzt. Zusätzlich ausgewertet: K5 (K plus lokale Referenz), Kp (K plus Kontaktprior), K5p (beides). H6 wird wie geplant an K geprüft.
 5. **Satzgrößen:** Entwicklung 400, Kalibrierung 1200, Test 1500, Verschiebungen je 400 Bilder.
 6. **Schattenklasse:** Schwelle 0,3 statt 0,5, weil Schatten auf schwarzen Feldern kaum sichtbar sind. Das begünstigt V4.
+7. **Nachtraining beider Netze** (je 1600 Schritte, 8000 neue Ausschnitte) mit mehr leeren Brettstellen. Anlass waren Fehlalarme auf blanken Drähten in 60 Probebildern (Startwerte 710000–710059). Diese Bilder gehören zu keinem Auswertungssatz.
+8. **Gleiche Echtheitsprüfung für alle.** Merkmale des Pfeilkörpers (Fläche, Länge, Schlankheit) fließen bei allen Verfahren in die Konfidenz ein, auch beim Bestand, der sie in der App nicht hat. Das begünstigt den Bestand.
+9. **Kontaktprior** (Kp, K5p) wirkt nach Bayes auch auf die Echtheit: Eine Messung mitten im Draht ist eher ein Scheinpunkt als ein Dart.

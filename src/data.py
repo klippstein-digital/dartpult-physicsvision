@@ -20,17 +20,20 @@ def cross_points(sc):
     return S.project(sc, np.stack([r * np.sin(a), r * np.cos(a), np.full(20, sc.wire_h)], 1))
 
 
+MIX = (0.75, 0.90)  # Anteil Ausschnitte an Darts, bis hierher Drahtkreuze, Rest beliebige Brettstelle
+
+
 def one(args):
-    seed, low = args
+    seed, low, mix = args
     rng = np.random.default_rng(seed + 10**9)
     sc, cam = S.make_scene(seed, "grund"), S.cam_params(seed, "grund")
     tr, X = S.truth(sc), cross_points(sc)
     out = []
     for _ in range(4):
         q = rng.random()
-        if q < 0.75 and tr:
+        if q < mix[0] and tr:
             t = tr[rng.integers(len(tr))]["uv"] + rng.uniform(-45, 45, 2)
-        elif q < 0.9:
+        elif q < mix[1]:
             t = X[rng.integers(20)] + rng.uniform(-40, 40, 2)
         else:
             a, r = rng.uniform(0, 2 * np.pi), 190 * np.sqrt(rng.random())
@@ -54,9 +57,9 @@ def one(args):
     return out
 
 
-def build(path, n, low, start):
-    with Pool(2) as p:
-        r = [x for o in p.imap(one, [(start + i, low) for i in range(n // 4)], chunksize=16) for x in o]
+def build(path, n, low, start, mix=MIX, procs=2):
+    with Pool(procs) as p:
+        r = [x for o in p.imap(one, [(start + i, low, mix) for i in range(n // 4)], chunksize=16) for x in o]
     np.savez(path, im=np.stack([a[0] for a in r]), cls=np.stack([a[1] for a in r]), inst=np.stack([a[2] for a in r]), tips=np.stack([a[3] for a in r]), X=np.stack([a[4] for a in r]))
 
 
@@ -96,4 +99,7 @@ if __name__ == "__main__":
         build("/home/claude/pv_data/hr.npz", 12000, False, 5_000_000)
     if which in ("lr", "beide"):
         build("/home/claude/pv_data/lr.npz", 12000, True, 6_000_000)
+    if which == "nach":  # Nachtraining: mehr leere Brettstellen mit blanken Drähten
+        build("/home/claude/pv_data/hr2.npz", 8000, False, 7_000_000, (0.45, 0.60), 1)
+        build("/home/claude/pv_data/lr2.npz", 8000, True, 8_000_000, (0.45, 0.60), 1)
     print("fertig")

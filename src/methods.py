@@ -137,6 +137,13 @@ def contact_axis(M: Maps, p, scale):
     return dict(a=a, off=off, lev=lev, s2=float(s2), rho2=float(ev[1]), n=n, se=float(se), run=run, front=float(front), aniso=float(ev[1] / max(ev[0], 1e-6)))
 
 
+def body(ax):
+    """Merkmale der Echtheitsprüfung: Hängt an diesem Punkt ein Pfeilkörper? Für alle Verfahren gleich."""
+    if ax is None:
+        return [0.0, 0.0, 0.0, 0.0, 0.0]
+    return [1.0, np.log1p(ax["n"]) / 5, ax["run"] / 10, np.log(np.clip(ax["aniso"], 1, 200)) / 4, min(abs(ax["off"]), 5.0) / 5]
+
+
 def contact_ellipse(pose, q, uv, a, rp=1.12):
     """Die Spitze hat einen Durchmesser: Ihr Fußkreis reicht im Bild vor die Achse. Betrag in Pixeln entlang -a."""
     c = G.to_board(q, uv)[0]
@@ -386,7 +393,9 @@ def extract(im, x0, y0, M: Maps, ML: Maps, dims, radii, cal_true, seed):
             d = np.linalg.norm(uv - c, axis=1) if len(uv) else np.array([99.0])
             pts.append(uv[d.argmin()] if d.min() < 12 else None)
         tp = peaks(mp.tip, 0.3, nms)[:8]  # Schwelle 0,25 und höchstens 3 Spitzen folgen in Stufe 2 nach der Kalibrierung
-        out["B0_" + tag] = dict(H=G.swift_calibration(pts), ncal=sum(p is not None for p in pts), tips=mp.native(tp[:, :2]), conf=tp[:, 2], pts=pts)
+        s_ = 1.5 / np.sqrt(mp.sx * mp.sy)  # grober Maßstab, nur für die Echtheitsprüfung
+        out["B0_" + tag] = dict(H=G.swift_calibration(pts), ncal=sum(p is not None for p in pts), tips=mp.native(tp[:, :2]), conf=tp[:, 2], pts=pts,
+                                body=[body(contact_axis(mp, t[:2], s_)) for t in tp])
     fit = None
     if len(X):
         H0 = G.start_pose(M.native(X[:, :2]), X[:, 2])
@@ -408,13 +417,18 @@ def extract(im, x0, y0, M: Maps, ML: Maps, dims, radii, cal_true, seed):
     det = lambda xy: float(np.sqrt(abs(np.linalg.det(np.stack([(G.project_h(q, xy + d) - G.project_h(q, xy))[0] for d in (np.array([[1.0, 0]]), np.array([[0, 1.0]]))])))))
     sc0 = det(np.zeros((1, 2)))
     tp = peaks(M.tip, 0.3, 4)[:12]
-    out["V1"] = [dict(uv=M.native(t[:2]), conf=t[2], curv=t[3]) for t in tp]
+    out["V1"] = []
+    for t in tp:
+        ax = contact_axis(M, t[:2], sc0)
+        out["V1"].append(dict(uv=M.native(t[:2]), conf=t[2], curv=t[3], body=body(ax), axis=ax))
     out["V2"] = []
     for t in peaks(M.vis, 0.3, 4)[:12]:
         ax = contact_axis(M, t[:2], sc0)
         if ax is not None:
             ax["base"] = contact_ellipse(pose, q, M.native(t[:2]), ax["a"])
-        out["V2"].append(dict(uv=M.native(t[:2]), conf=t[2], curv=t[3], axis=ax))
+        # Nur V2 kennt ein Spitzenende: Liegt der Punkt dort, und beginnt davor wirklich das Brett?
+        end = [0.0, 1.0, 1.0] if ax is None or not np.isfinite(ax["se"]) else [1.0, min(abs(ax["se"] + ax["base"]), 5.0) / 5, float(ax["front"])]
+        out["V2"].append(dict(uv=M.native(t[:2]), conf=t[2], curv=t[3], axis=ax, body=body(ax) + end))
     out["V3"], out["V4"], out["V6"] = [], [], []
     rng = np.random.default_rng(seed)
     bs = barrels(M, sc0)

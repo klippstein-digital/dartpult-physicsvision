@@ -3,12 +3,13 @@ import jax, jax.numpy as jnp, numpy as np, optax
 import net, data
 
 tag, steps = sys.argv[1], int(sys.argv[2])
+nach = len(sys.argv) > 3  # Nachtraining auf den Gewichten des ersten Laufs
 sig = 1.6 if tag == "hr" else 1.3
-z = np.load(f"/home/claude/pv_data/{tag}.npz")
+z = np.load(f"/home/claude/pv_data/{tag}{'2' if nach else ''}.npz")
 D = {k: z[k] for k in z.files}
 n = len(D["im"])
-p = net.init(1)
-opt = optax.chain(optax.clip_by_global_norm(1.0), optax.adam(optax.warmup_cosine_decay_schedule(2e-4, 3e-3, 200, steps, 2e-5)))
+p = jax.tree.map(jnp.asarray, pickle.load(open(f"/home/claude/pv_data/{tag}.pkl", "rb"))) if nach else net.init(1)
+opt = optax.chain(optax.clip_by_global_norm(1.0), optax.adam(optax.warmup_cosine_decay_schedule(2e-4, 1.5e-3 if nach else 3e-3, 100 if nach else 200, steps, 2e-5)))
 st = opt.init(p)
 
 @jax.jit
@@ -17,7 +18,7 @@ def step(p, st, x, c, H, V):
     u, st = opt.update(g, st)
     return optax.apply_updates(p, u), st, l, aux
 
-rng = np.random.default_rng(0); t0 = time.time(); hist = []
+rng = np.random.default_rng(1 if nach else 0); t0 = time.time(); hist = []
 for i in range(steps):
     b = np.sort(rng.integers(0, n, 16))
     x, c, ins, tips, X = (D[k][b].copy() for k in ("im", "cls", "inst", "tips", "X"))
@@ -33,4 +34,4 @@ for i in range(steps):
     hist.append(float(l))
     if (i + 1) % 100 == 0:
         print(tag, i + 1, "%.4f" % np.mean(hist[-100:]), [round(float(a), 4) for a in aux], "%.0fs" % (time.time() - t0), flush=True)
-        pickle.dump(jax.tree.map(np.asarray, p), open(f"/home/claude/pv_data/{tag}.pkl", "wb"))
+        pickle.dump(jax.tree.map(np.asarray, p), open(f"/home/claude/pv_data/{tag}{'_neu' if nach else ''}.pkl", "wb"))

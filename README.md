@@ -40,6 +40,7 @@ Bestätigt: H1, H2, H4, H7. Widerlegt: H3, H5, H8, H9. Verfehlt: H6 (Abdeckung),
 | `tests/` | prüft die geometrischen Gleichungen gegen den Bildgenerator |
 | `ergebnisse/` | Zahlen der Studie als JSON |
 | `netze/` | die beiden trainierten Netze |
+| `blender/` | Blender-Generator V4.6 mit Abnahmeprüfung, siehe `blender/README.md` |
 
 ## Ausführen
 

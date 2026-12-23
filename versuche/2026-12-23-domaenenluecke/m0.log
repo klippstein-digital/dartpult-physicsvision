@@ -1,0 +1,7 @@
+A3 {'test': {'n': 220, 'gefunden': np.float64(0.9409), 'fehlspitzen': np.float64(6.6)}, 'v_licht': {'n': 222, 'gefunden': np.float64(0.7838), 'fehlspitzen': np.float64(40.05)}, 'v_brett': {'n': 202, 'gefunden': np.float64(0.8911), 'fehlspitzen': np.float64(33.59)}} 648
+A4 {'test': {'n': 220, 'gefunden': np.float64(0.9409), 'fehlspitzen': np.float64(6.29)}, 'v_licht': {'n': 222, 'gefunden': np.float64(0.8108), 'fehlspitzen': np.float64(26.76)}, 'v_brett': {'n': 202, 'gefunden': np.float64(0.9158), 'fehlspitzen': np.float64(29.26)}} 853
+A0 [('test', [np.float64(74.5), np.float64(88.2), np.float64(94.5)]), ('v_licht', [np.float64(2.7), np.float64(4.5), np.float64(12.2)]), ('v_brett', [np.float64(3.0), np.float64(6.4), np.float64(35.6)])]
+A1 [('test', [np.float64(69.5), np.float64(86.4), np.float64(94.5)]), ('v_licht', [np.float64(3.6), np.float64(5.0), np.float64(13.5)]), ('v_brett', [np.float64(1.5), np.float64(4.0), np.float64(28.7)])]
+A2 [('test', [np.float64(66.8), np.float64(81.4), np.float64(93.2)]), ('v_licht', [np.float64(12.6), np.float64(21.6), np.float64(54.1)]), ('v_brett', [np.float64(6.9), np.float64(18.8), np.float64(71.3)])]
+A3 [('test', [np.float64(65.5), np.float64(83.2), np.float64(93.6)]), ('v_licht', [np.float64(18.9), np.float64(27.5), np.float64(52.3)]), ('v_brett', [np.float64(5.0), np.float64(17.8), np.float64(63.9)])]
+A4 [('test', [np.float64(50.5), np.float64(76.4), np.float64(93.6)]), ('v_licht', [np.float64(18.9), np.float64(28.8), np.float64(58.1)]), ('v_brett', [np.float64(2.5), np.float64(12.4), np.float64(65.3)])]

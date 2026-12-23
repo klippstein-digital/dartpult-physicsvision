@@ -1,0 +1,180 @@
+{
+ "geometrie": {
+  "3": {
+   "bilder": 141,
+   "vier_punkte_mittel": 15.525112794940446,
+   "vier_punkte_median": 15.081370957255155,
+   "ringmetrik_mittel": 0.22812959733139185
+  },
+  "4": {
+   "bilder": 1357,
+   "vier_punkte_mittel": 1.0138393431827695,
+   "vier_punkte_median": 0.9762499507032886,
+   "ringmetrik_mittel": 0.21474194344309075
+  }
+ },
+ "B0-640 kalibriert ohne Notlösung": {
+  "bilder_mit_4_punkten": 1389,
+  "schwelle": null,
+  "kalibriert": {
+   "angenommen": 0,
+   "falsch": 0,
+   "rate": null,
+   "grenze95": 1.0,
+   "abdeckung": 0.0
+  },
+  "produktionsregel": {
+   "angenommen": 1542,
+   "falsch": 66,
+   "rate": 0.042801556420233464,
+   "grenze95": 0.052276773212847315,
+   "abdeckung": 0.4525939177101968
+  },
+  "kurve": {
+   "5": 0.005917159763313609,
+   "10": 0.002967359050445104,
+   "20": 0.0029717682020802376,
+   "30": 0.017664376840039256,
+   "40": 0.030014641288433383,
+   "50": 0.049533799533799536,
+   "60": 0.08951651507898516,
+   "70": 0.151033386327504
+  }
+ },
+ "B0-nativ kalibriert ohne Notlösung": {
+  "bilder_mit_4_punkten": 1357,
+  "schwelle": 0.9222879001230445,
+  "kalibriert": {
+   "angenommen": 1336,
+   "falsch": 7,
+   "rate": 0.005239520958083832,
+   "grenze95": 0.009818766319530877,
+   "abdeckung": 0.3968395945140131
+  },
+  "produktionsregel": {
+   "angenommen": 2174,
+   "falsch": 47,
+   "rate": 0.021619135234590615,
+   "grenze95": 0.027486932799774495,
+   "abdeckung": 0.6359570661896243
+  },
+  "kurve": {
+   "5": 0.0,
+   "10": 0.002976190476190476,
+   "20": 0.002976190476190476,
+   "30": 0.002976190476190476,
+   "40": 0.005934718100890208,
+   "50": 0.008293838862559242,
+   "60": 0.01665034280117532,
+   "70": 0.039473684210526314
+  }
+ },
+ "gruende V1": {
+  "gesamt": 3354,
+  "verdeckt": 121,
+  "nicht_gefunden": 159,
+  "echtheit": 1450,
+  "draht": 17,
+  "gezaehlt": 1607,
+  "falsch": 0,
+  "geprueft": 0
+ },
+ "gruende K": {
+  "gesamt": 3354,
+  "verdeckt": 121,
+  "nicht_gefunden": 171,
+  "echtheit": 1453,
+  "draht": 26,
+  "gezaehlt": 1565,
+  "falsch": 0,
+  "geprueft": 18
+ },
+ "fehler V1": [
+  {
+   "seed": 300371,
+   "gezaehlt": "S1",
+   "wahr": null,
+   "sichtbar": null,
+   "fehler_mm": null,
+   "draht_mm": null,
+   "S": 0.9588158441462855,
+   "darts": 3
+  },
+  {
+   "seed": 300483,
+   "gezaehlt": "S7",
+   "wahr": null,
+   "sichtbar": null,
+   "fehler_mm": null,
+   "draht_mm": null,
+   "S": 0.9454350163674862,
+   "darts": 3
+  },
+  {
+   "seed": 301277,
+   "gezaehlt": "S4",
+   "wahr": null,
+   "sichtbar": null,
+   "fehler_mm": null,
+   "draht_mm": null,
+   "S": 0.9644302900442792,
+   "darts": 3
+  },
+  {
+   "seed": 301478,
+   "gezaehlt": "S19",
+   "wahr": null,
+   "sichtbar": null,
+   "fehler_mm": null,
+   "draht_mm": null,
+   "S": 0.940910527886463,
+   "darts": 3
+  }
+ ],
+ "fehler K": [
+  {
+   "seed": 300593,
+   "gezaehlt": "M",
+   "wahr": null,
+   "sichtbar": null,
+   "fehler_mm": null,
+   "draht_mm": null,
+   "S": 0.9423092863378666,
+   "darts": 3
+  },
+  {
+   "seed": 300965,
+   "gezaehlt": "S17",
+   "wahr": null,
+   "sichtbar": null,
+   "fehler_mm": null,
+   "draht_mm": null,
+   "S": 0.9339650242173096,
+   "darts": 3
+  },
+  {
+   "seed": 301277,
+   "gezaehlt": "S4",
+   "wahr": null,
+   "sichtbar": null,
+   "fehler_mm": null,
+   "draht_mm": null,
+   "S": 0.943484467889928,
+   "darts": 3
+  }
+ ],
+ "bootstrap V1": {
+  "rate95": 0.004510600266045891,
+  "abdeckung": [
+   0.4591890757141664,
+   0.49939799821192776
+  ]
+ },
+ "bootstrap K": {
+  "rate95": 0.003838771593090211,
+  "abdeckung": [
+   0.44670020609106903,
+   0.4855697846373132
+  ]
+ }
+}

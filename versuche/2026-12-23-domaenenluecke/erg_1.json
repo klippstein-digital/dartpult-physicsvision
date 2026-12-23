@@ -1,0 +1,70 @@
+{
+ "A1": {
+  "test": {
+   "n": 220,
+   "gefunden": 0.9545,
+   "fehlspitzen": 6.37
+  },
+  "v_licht": {
+   "n": 222,
+   "gefunden": 0.6577,
+   "fehlspitzen": 335.42
+  },
+  "v_brett": {
+   "n": 202,
+   "gefunden": 0.8614,
+   "fehlspitzen": 118.58
+  }
+ },
+ "A2": {
+  "test": {
+   "n": 220,
+   "gefunden": 0.9455,
+   "fehlspitzen": 5.77
+  },
+  "v_licht": {
+   "n": 222,
+   "gefunden": 0.7703,
+   "fehlspitzen": 20.23
+  },
+  "v_brett": {
+   "n": 202,
+   "gefunden": 0.8812,
+   "fehlspitzen": 32.1
+  }
+ },
+ "A3": {
+  "test": {
+   "n": 220,
+   "gefunden": 0.9455,
+   "fehlspitzen": 5.46
+  },
+  "v_licht": {
+   "n": 222,
+   "gefunden": 0.7883,
+   "fehlspitzen": 54.43
+  },
+  "v_brett": {
+   "n": 202,
+   "gefunden": 0.901,
+   "fehlspitzen": 28.61
+  }
+ },
+ "A4": {
+  "test": {
+   "n": 220,
+   "gefunden": 0.9409,
+   "fehlspitzen": 4.88
+  },
+  "v_licht": {
+   "n": 222,
+   "gefunden": 0.7928,
+   "fehlspitzen": 23.54
+  },
+  "v_brett": {
+   "n": 202,
+   "gefunden": 0.896,
+   "fehlspitzen": 29.49
+  }
+ }
+}

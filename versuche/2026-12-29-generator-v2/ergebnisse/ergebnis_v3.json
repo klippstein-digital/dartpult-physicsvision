@@ -1,0 +1,414 @@
+{
+ "V3 nur synthetisch | alle": {
+  "gefunden": 32,
+  "n": 47,
+  "staerkste": 2,
+  "fehl": 22.01851851851852,
+  "median": 1.0535639359782532,
+  "kreuze": 0.9833333333333333,
+  "kreuz_mm": 0.7854762356883245,
+  "kreuz_falsch": 9.62962962962963,
+  "einzeln": {
+   "0002-01": [
+    false,
+    false
+   ],
+   "0005-01": [
+    true,
+    false
+   ],
+   "0006-01": [
+    true,
+    false
+   ],
+   "0007-01": [
+    true,
+    false
+   ],
+   "0008-01": [
+    true,
+    false
+   ],
+   "0009-01": [
+    true,
+    false
+   ],
+   "0010-01": [
+    true,
+    false
+   ],
+   "0010-02": [
+    true,
+    false
+   ],
+   "0012-01": [
+    true,
+    false
+   ],
+   "0013-01": [
+    false,
+    false
+   ],
+   "0014-01": [
+    false,
+    false
+   ],
+   "0015-01": [
+    true,
+    false
+   ],
+   "0016-01": [
+    false,
+    false
+   ],
+   "0017-01": [
+    true,
+    false
+   ],
+   "0018-01": [
+    true,
+    false
+   ],
+   "0019-01": [
+    true,
+    false
+   ],
+   "0020-01": [
+    false,
+    false
+   ],
+   "0021-01": [
+    true,
+    false
+   ],
+   "0022-01": [
+    true,
+    false
+   ],
+   "0023-01": [
+    true,
+    false
+   ],
+   "0024-01": [
+    true,
+    false
+   ],
+   "0025-01": [
+    false,
+    false
+   ],
+   "0028-01": [
+    true,
+    false
+   ],
+   "0029-01": [
+    false,
+    false
+   ],
+   "0031-01": [
+    true,
+    false
+   ],
+   "0032-01": [
+    true,
+    false
+   ],
+   "0033-01": [
+    false,
+    false
+   ],
+   "0034-01": [
+    true,
+    false
+   ],
+   "0035-01": [
+    true,
+    false
+   ],
+   "0036-01": [
+    true,
+    false
+   ],
+   "0037-01": [
+    true,
+    false
+   ],
+   "0038-01": [
+    true,
+    false
+   ],
+   "0039-01": [
+    true,
+    true
+   ],
+   "0042-01": [
+    true,
+    false
+   ],
+   "0043-01": [
+    true,
+    false
+   ],
+   "0044-01": [
+    true,
+    true
+   ],
+   "0045-01": [
+    true,
+    false
+   ],
+   "0046-01": [
+    false,
+    false
+   ],
+   "0047-01": [
+    true,
+    false
+   ],
+   "0048-01": [
+    true,
+    false
+   ],
+   "0049-01": [
+    false,
+    false
+   ],
+   "0050-01": [
+    false,
+    false
+   ],
+   "0051-01": [
+    true,
+    false
+   ],
+   "0052-01": [
+    false,
+    false
+   ],
+   "0053-01": [
+    false,
+    false
+   ],
+   "0054-01": [
+    false,
+    false
+   ],
+   "0055-01": [
+    false,
+    false
+   ]
+  }
+ },
+ "V3 nur synthetisch | Standort 1+2": {
+  "gefunden": 25,
+  "n": 33,
+  "staerkste": 1,
+  "fehl": 27.18421052631579,
+  "median": 0.9664997538200817,
+  "kreuze": 0.9947368421052631,
+  "kreuz_mm": 0.67585775150187,
+  "kreuz_falsch": 9.342105263157896,
+  "einzeln": {
+   "0002-01": [
+    false,
+    false
+   ],
+   "0005-01": [
+    true,
+    false
+   ],
+   "0006-01": [
+    true,
+    false
+   ],
+   "0007-01": [
+    true,
+    false
+   ],
+   "0008-01": [
+    true,
+    false
+   ],
+   "0009-01": [
+    true,
+    false
+   ],
+   "0010-01": [
+    true,
+    false
+   ],
+   "0010-02": [
+    true,
+    false
+   ],
+   "0012-01": [
+    true,
+    false
+   ],
+   "0013-01": [
+    false,
+    false
+   ],
+   "0014-01": [
+    false,
+    false
+   ],
+   "0015-01": [
+    true,
+    false
+   ],
+   "0016-01": [
+    false,
+    false
+   ],
+   "0017-01": [
+    true,
+    false
+   ],
+   "0018-01": [
+    true,
+    false
+   ],
+   "0019-01": [
+    true,
+    false
+   ],
+   "0020-01": [
+    false,
+    false
+   ],
+   "0021-01": [
+    true,
+    false
+   ],
+   "0022-01": [
+    true,
+    false
+   ],
+   "0023-01": [
+    true,
+    false
+   ],
+   "0024-01": [
+    true,
+    false
+   ],
+   "0025-01": [
+    false,
+    false
+   ],
+   "0028-01": [
+    true,
+    false
+   ],
+   "0029-01": [
+    false,
+    false
+   ],
+   "0031-01": [
+    true,
+    false
+   ],
+   "0032-01": [
+    true,
+    false
+   ],
+   "0033-01": [
+    false,
+    false
+   ],
+   "0034-01": [
+    true,
+    false
+   ],
+   "0035-01": [
+    true,
+    false
+   ],
+   "0036-01": [
+    true,
+    false
+   ],
+   "0037-01": [
+    true,
+    false
+   ],
+   "0038-01": [
+    true,
+    false
+   ],
+   "0039-01": [
+    true,
+    true
+   ]
+  }
+ },
+ "V3 nur synthetisch | Standort 3": {
+  "gefunden": 7,
+  "n": 14,
+  "staerkste": 1,
+  "fehl": 9.75,
+  "median": 1.62673081626181,
+  "kreuze": 0.95625,
+  "kreuz_mm": 1.4953861325782256,
+  "kreuz_falsch": 10.3125,
+  "einzeln": {
+   "0042-01": [
+    true,
+    false
+   ],
+   "0043-01": [
+    true,
+    false
+   ],
+   "0044-01": [
+    true,
+    true
+   ],
+   "0045-01": [
+    true,
+    false
+   ],
+   "0046-01": [
+    false,
+    false
+   ],
+   "0047-01": [
+    true,
+    false
+   ],
+   "0048-01": [
+    true,
+    false
+   ],
+   "0049-01": [
+    false,
+    false
+   ],
+   "0050-01": [
+    false,
+    false
+   ],
+   "0051-01": [
+    true,
+    false
+   ],
+   "0052-01": [
+    false,
+    false
+   ],
+   "0053-01": [
+    false,
+    false
+   ],
+   "0054-01": [
+    false,
+    false
+   ],
+   "0055-01": [
+    false,
+    false
+   ]
+  }
+ }
+}

@@ -1,0 +1,434 @@
+{
+"0001-01": {
+"dart": false,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": null
+},
+"0002-01": {
+"dart": true,
+"ab": 9.29333421775397,
+"falsch": 2,
+"bester": false,
+"feld": null,
+"wahr": "1"
+},
+"0003-01": {
+"dart": false,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": null
+},
+"0004-01": {
+"dart": false,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": null
+},
+"0005-01": {
+"dart": true,
+"ab": 0.5117816099796291,
+"falsch": 1,
+"bester": true,
+"feld": "18",
+"wahr": "18"
+},
+"0006-01": {
+"dart": true,
+"ab": 1.1691232241069347,
+"falsch": 0,
+"bester": true,
+"feld": "4",
+"wahr": "4"
+},
+"0007-01": {
+"dart": true,
+"ab": 1.5574004818915914,
+"falsch": 0,
+"bester": true,
+"feld": "1",
+"wahr": "1"
+},
+"0008-01": {
+"dart": true,
+"ab": 29.16754753003705,
+"falsch": 1,
+"bester": false,
+"feld": null,
+"wahr": "11"
+},
+"0009-01": {
+"dart": true,
+"ab": 0.31285416229812907,
+"falsch": 1,
+"bester": true,
+"feld": "4",
+"wahr": "4"
+},
+"0010-01": {
+"dart": true,
+"ab": 4.014763896303417,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "12"
+},
+"0010-02": {
+"dart": true,
+"ab": 4.671009122172987,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "12"
+},
+"0011-01": {
+"dart": false,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": null
+},
+"0012-01": {
+"dart": true,
+"ab": 1.2706912989127375,
+"falsch": 1,
+"bester": true,
+"feld": "5",
+"wahr": "5"
+},
+"0013-01": {
+"dart": true,
+"ab": 8.220322066316776,
+"falsch": 1,
+"bester": false,
+"feld": null,
+"wahr": "12"
+},
+"0014-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "7"
+},
+"0015-01": {
+"dart": true,
+"ab": 8.324595753855792,
+"falsch": 2,
+"bester": false,
+"feld": null,
+"wahr": "17"
+},
+"0016-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "12"
+},
+"0017-01": {
+"dart": true,
+"ab": 0.8023092668984793,
+"falsch": 0,
+"bester": true,
+"feld": "9",
+"wahr": "9"
+},
+"0018-01": {
+"dart": true,
+"ab": 10.489182359256494,
+"falsch": 1,
+"bester": false,
+"feld": null,
+"wahr": "T7"
+},
+"0019-01": {
+"dart": true,
+"ab": 3.9166220585030618,
+"falsch": 1,
+"bester": false,
+"feld": null,
+"wahr": "16"
+},
+"0020-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "2"
+},
+"0021-01": {
+"dart": true,
+"ab": 0.6163328358359939,
+"falsch": 1,
+"bester": true,
+"feld": "19",
+"wahr": "19"
+},
+"0022-01": {
+"dart": true,
+"ab": 2.4367376903584628,
+"falsch": 2,
+"bester": true,
+"feld": "14",
+"wahr": "14"
+},
+"0023-01": {
+"dart": true,
+"ab": 18.69405795095493,
+"falsch": 1,
+"bester": false,
+"feld": null,
+"wahr": "1"
+},
+"0024-01": {
+"dart": true,
+"ab": 1.0581024575314237,
+"falsch": 0,
+"bester": true,
+"feld": "16",
+"wahr": "16"
+},
+"0025-01": {
+"dart": true,
+"ab": 17.181073370569514,
+"falsch": 1,
+"bester": false,
+"feld": null,
+"wahr": "8"
+},
+"0028-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "25"
+},
+"0029-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "25"
+},
+"0030-01": {
+"dart": false,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": null
+},
+"0031-01": {
+"dart": true,
+"ab": 1.8358217064944977,
+"falsch": 1,
+"bester": true,
+"feld": "16",
+"wahr": "16"
+},
+"0032-01": {
+"dart": true,
+"ab": 1.0320460164105214,
+"falsch": 0,
+"bester": true,
+"feld": "4",
+"wahr": "4"
+},
+"0033-01": {
+"dart": true,
+"ab": 6.0117927968635865,
+"falsch": 1,
+"bester": false,
+"feld": null,
+"wahr": "8"
+},
+"0034-01": {
+"dart": true,
+"ab": 2.0072652784824867,
+"falsch": 0,
+"bester": true,
+"feld": "13",
+"wahr": "13"
+},
+"0035-01": {
+"dart": true,
+"ab": 8.509241796254313,
+"falsch": 1,
+"bester": false,
+"feld": null,
+"wahr": "T9"
+},
+"0036-01": {
+"dart": true,
+"ab": 3.685283763803668,
+"falsch": 1,
+"bester": false,
+"feld": null,
+"wahr": "20"
+},
+"0037-01": {
+"dart": true,
+"ab": 110.09658842281985,
+"falsch": 1,
+"bester": false,
+"feld": null,
+"wahr": "8"
+},
+"0038-01": {
+"dart": true,
+"ab": 3.381031259236432,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "8"
+},
+"0039-01": {
+"dart": true,
+"ab": 1.1621979895098375,
+"falsch": 0,
+"bester": true,
+"feld": "19",
+"wahr": "19"
+},
+"0040-01": {
+"dart": false,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": null
+},
+"0041-01": {
+"dart": false,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": null
+},
+"0042-01": {
+"dart": true,
+"ab": 1.5616323621855503,
+"falsch": 0,
+"bester": true,
+"feld": "11",
+"wahr": "11"
+},
+"0043-01": {
+"dart": true,
+"ab": 2.4914883838656374,
+"falsch": 0,
+"bester": true,
+"feld": "25",
+"wahr": "25"
+},
+"0044-01": {
+"dart": true,
+"ab": 0.35231071995218366,
+"falsch": 0,
+"bester": true,
+"feld": "1",
+"wahr": "1"
+},
+"0045-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "25"
+},
+"0046-01": {
+"dart": true,
+"ab": 2.685180505613004,
+"falsch": 1,
+"bester": false,
+"feld": "19",
+"wahr": "3"
+},
+"0047-01": {
+"dart": true,
+"ab": 2.1495424896169633,
+"falsch": 0,
+"bester": true,
+"feld": "2",
+"wahr": "2"
+},
+"0048-01": {
+"dart": true,
+"ab": 1.4201554070449278,
+"falsch": 0,
+"bester": true,
+"feld": "10",
+"wahr": "10"
+},
+"0049-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "8"
+},
+"0050-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "1"
+},
+"0051-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "D1"
+},
+"0052-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "D1"
+},
+"0053-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "D1"
+},
+"0054-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "D1"
+},
+"0055-01": {
+"dart": true,
+"ab": null,
+"falsch": 0,
+"bester": false,
+"feld": null,
+"wahr": "D1"
+}
+}

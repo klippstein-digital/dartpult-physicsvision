@@ -1,3 +1,5 @@
 __pycache__/
 *.so
+*.dll
+dartpult-training.zip
 daten/

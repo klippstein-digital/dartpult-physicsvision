@@ -1,0 +1,1698 @@
+{
+ "A0 Studie | Standort 1+2": {
+  "gefunden": 1,
+  "n": 33,
+  "staerkste": 0,
+  "fehl": 1.605263157894737,
+  "median": 2.994295815240469,
+  "kreuze": 0.007894736842105263,
+  "kreuz_mm": 1.422841045213925,
+  "kreuz_falsch": 7.2631578947368425,
+  "einzeln": {
+   "0002-01": [
+    true,
+    false
+   ],
+   "0005-01": [
+    false,
+    false
+   ],
+   "0006-01": [
+    false,
+    false
+   ],
+   "0007-01": [
+    false,
+    false
+   ],
+   "0008-01": [
+    false,
+    false
+   ],
+   "0009-01": [
+    false,
+    false
+   ],
+   "0010-01": [
+    false,
+    false
+   ],
+   "0010-02": [
+    false,
+    false
+   ],
+   "0012-01": [
+    false,
+    false
+   ],
+   "0013-01": [
+    false,
+    false
+   ],
+   "0014-01": [
+    false,
+    false
+   ],
+   "0015-01": [
+    false,
+    false
+   ],
+   "0016-01": [
+    false,
+    false
+   ],
+   "0017-01": [
+    false,
+    false
+   ],
+   "0018-01": [
+    false,
+    false
+   ],
+   "0019-01": [
+    false,
+    false
+   ],
+   "0020-01": [
+    false,
+    false
+   ],
+   "0021-01": [
+    false,
+    false
+   ],
+   "0022-01": [
+    false,
+    false
+   ],
+   "0023-01": [
+    false,
+    false
+   ],
+   "0024-01": [
+    false,
+    false
+   ],
+   "0025-01": [
+    false,
+    false
+   ],
+   "0028-01": [
+    false,
+    false
+   ],
+   "0029-01": [
+    false,
+    false
+   ],
+   "0031-01": [
+    false,
+    false
+   ],
+   "0032-01": [
+    false,
+    false
+   ],
+   "0033-01": [
+    false,
+    false
+   ],
+   "0034-01": [
+    false,
+    false
+   ],
+   "0035-01": [
+    false,
+    false
+   ],
+   "0036-01": [
+    false,
+    false
+   ],
+   "0037-01": [
+    false,
+    false
+   ],
+   "0038-01": [
+    false,
+    false
+   ],
+   "0039-01": [
+    false,
+    false
+   ]
+  }
+ },
+ "A0 Studie | Standort 3": {
+  "gefunden": 0,
+  "n": 14,
+  "staerkste": 0,
+  "fehl": 0.875,
+  "median": null,
+  "kreuze": 0.003125,
+  "kreuz_mm": 3.845219284248141,
+  "kreuz_falsch": 9.3125,
+  "einzeln": {
+   "0042-01": [
+    false,
+    false
+   ],
+   "0043-01": [
+    false,
+    false
+   ],
+   "0044-01": [
+    false,
+    false
+   ],
+   "0045-01": [
+    false,
+    false
+   ],
+   "0046-01": [
+    false,
+    false
+   ],
+   "0047-01": [
+    false,
+    false
+   ],
+   "0048-01": [
+    false,
+    false
+   ],
+   "0049-01": [
+    false,
+    false
+   ],
+   "0050-01": [
+    false,
+    false
+   ],
+   "0051-01": [
+    false,
+    false
+   ],
+   "0052-01": [
+    false,
+    false
+   ],
+   "0053-01": [
+    false,
+    false
+   ],
+   "0054-01": [
+    false,
+    false
+   ],
+   "0055-01": [
+    false,
+    false
+   ]
+  }
+ },
+ "B0 Streuung | Standort 1+2": {
+  "gefunden": 0,
+  "n": 33,
+  "staerkste": 0,
+  "fehl": 1.0,
+  "median": null,
+  "kreuze": 0.034210526315789476,
+  "kreuz_mm": 1.022331607922066,
+  "kreuz_falsch": 8.631578947368421,
+  "einzeln": {
+   "0002-01": [
+    false,
+    false
+   ],
+   "0005-01": [
+    false,
+    false
+   ],
+   "0006-01": [
+    false,
+    false
+   ],
+   "0007-01": [
+    false,
+    false
+   ],
+   "0008-01": [
+    false,
+    false
+   ],
+   "0009-01": [
+    false,
+    false
+   ],
+   "0010-01": [
+    false,
+    false
+   ],
+   "0010-02": [
+    false,
+    false
+   ],
+   "0012-01": [
+    false,
+    false
+   ],
+   "0013-01": [
+    false,
+    false
+   ],
+   "0014-01": [
+    false,
+    false
+   ],
+   "0015-01": [
+    false,
+    false
+   ],
+   "0016-01": [
+    false,
+    false
+   ],
+   "0017-01": [
+    false,
+    false
+   ],
+   "0018-01": [
+    false,
+    false
+   ],
+   "0019-01": [
+    false,
+    false
+   ],
+   "0020-01": [
+    false,
+    false
+   ],
+   "0021-01": [
+    false,
+    false
+   ],
+   "0022-01": [
+    false,
+    false
+   ],
+   "0023-01": [
+    false,
+    false
+   ],
+   "0024-01": [
+    false,
+    false
+   ],
+   "0025-01": [
+    false,
+    false
+   ],
+   "0028-01": [
+    false,
+    false
+   ],
+   "0029-01": [
+    false,
+    false
+   ],
+   "0031-01": [
+    false,
+    false
+   ],
+   "0032-01": [
+    false,
+    false
+   ],
+   "0033-01": [
+    false,
+    false
+   ],
+   "0034-01": [
+    false,
+    false
+   ],
+   "0035-01": [
+    false,
+    false
+   ],
+   "0036-01": [
+    false,
+    false
+   ],
+   "0037-01": [
+    false,
+    false
+   ],
+   "0038-01": [
+    false,
+    false
+   ],
+   "0039-01": [
+    false,
+    false
+   ]
+  }
+ },
+ "B0 Streuung | Standort 3": {
+  "gefunden": 0,
+  "n": 14,
+  "staerkste": 0,
+  "fehl": 0.25,
+  "median": null,
+  "kreuze": 0.0,
+  "kreuz_mm": null,
+  "kreuz_falsch": 12.9375,
+  "einzeln": {
+   "0042-01": [
+    false,
+    false
+   ],
+   "0043-01": [
+    false,
+    false
+   ],
+   "0044-01": [
+    false,
+    false
+   ],
+   "0045-01": [
+    false,
+    false
+   ],
+   "0046-01": [
+    false,
+    false
+   ],
+   "0047-01": [
+    false,
+    false
+   ],
+   "0048-01": [
+    false,
+    false
+   ],
+   "0049-01": [
+    false,
+    false
+   ],
+   "0050-01": [
+    false,
+    false
+   ],
+   "0051-01": [
+    false,
+    false
+   ],
+   "0052-01": [
+    false,
+    false
+   ],
+   "0053-01": [
+    false,
+    false
+   ],
+   "0054-01": [
+    false,
+    false
+   ],
+   "0055-01": [
+    false,
+    false
+   ]
+  }
+ },
+ "B0f Farbe angeglichen | Standort 1+2": {
+  "gefunden": 14,
+  "n": 33,
+  "staerkste": 0,
+  "fehl": 159.10526315789474,
+  "median": 2.1763733980920676,
+  "kreuze": 0.8381578947368421,
+  "kreuz_mm": 0.8025733921047008,
+  "kreuz_falsch": 39.86842105263158,
+  "einzeln": {
+   "0002-01": [
+    true,
+    false
+   ],
+   "0005-01": [
+    true,
+    false
+   ],
+   "0006-01": [
+    true,
+    false
+   ],
+   "0007-01": [
+    true,
+    false
+   ],
+   "0008-01": [
+    true,
+    false
+   ],
+   "0009-01": [
+    true,
+    false
+   ],
+   "0010-01": [
+    true,
+    false
+   ],
+   "0010-02": [
+    true,
+    false
+   ],
+   "0012-01": [
+    false,
+    false
+   ],
+   "0013-01": [
+    false,
+    false
+   ],
+   "0014-01": [
+    false,
+    false
+   ],
+   "0015-01": [
+    false,
+    false
+   ],
+   "0016-01": [
+    false,
+    false
+   ],
+   "0017-01": [
+    true,
+    false
+   ],
+   "0018-01": [
+    false,
+    false
+   ],
+   "0019-01": [
+    false,
+    false
+   ],
+   "0020-01": [
+    false,
+    false
+   ],
+   "0021-01": [
+    true,
+    false
+   ],
+   "0022-01": [
+    false,
+    false
+   ],
+   "0023-01": [
+    false,
+    false
+   ],
+   "0024-01": [
+    true,
+    false
+   ],
+   "0025-01": [
+    false,
+    false
+   ],
+   "0028-01": [
+    false,
+    false
+   ],
+   "0029-01": [
+    false,
+    false
+   ],
+   "0031-01": [
+    true,
+    false
+   ],
+   "0032-01": [
+    false,
+    false
+   ],
+   "0033-01": [
+    false,
+    false
+   ],
+   "0034-01": [
+    false,
+    false
+   ],
+   "0035-01": [
+    false,
+    false
+   ],
+   "0036-01": [
+    false,
+    false
+   ],
+   "0037-01": [
+    true,
+    false
+   ],
+   "0038-01": [
+    false,
+    false
+   ],
+   "0039-01": [
+    true,
+    false
+   ]
+  }
+ },
+ "B0f Farbe angeglichen | Standort 3": {
+  "gefunden": 2,
+  "n": 14,
+  "staerkste": 0,
+  "fehl": 52.6875,
+  "median": 1.3760929847775767,
+  "kreuze": 0.534375,
+  "kreuz_mm": 1.6902800987165805,
+  "kreuz_falsch": 24.8125,
+  "einzeln": {
+   "0042-01": [
+    false,
+    false
+   ],
+   "0043-01": [
+    false,
+    false
+   ],
+   "0044-01": [
+    true,
+    false
+   ],
+   "0045-01": [
+    false,
+    false
+   ],
+   "0046-01": [
+    false,
+    false
+   ],
+   "0047-01": [
+    false,
+    false
+   ],
+   "0048-01": [
+    true,
+    false
+   ],
+   "0049-01": [
+    false,
+    false
+   ],
+   "0050-01": [
+    false,
+    false
+   ],
+   "0051-01": [
+    false,
+    false
+   ],
+   "0052-01": [
+    false,
+    false
+   ],
+   "0053-01": [
+    false,
+    false
+   ],
+   "0054-01": [
+    false,
+    false
+   ],
+   "0055-01": [
+    false,
+    false
+   ]
+  }
+ },
+ "B1 nur synthetisch, bunt | Standort 1+2": {
+  "gefunden": 11,
+  "n": 33,
+  "staerkste": 0,
+  "fehl": 39.63157894736842,
+  "median": 2.325661775138892,
+  "kreuze": 0.7802631578947369,
+  "kreuz_mm": 0.6691183233972824,
+  "kreuz_falsch": 123.26315789473684,
+  "einzeln": {
+   "0002-01": [
+    true,
+    false
+   ],
+   "0005-01": [
+    true,
+    false
+   ],
+   "0006-01": [
+    false,
+    false
+   ],
+   "0007-01": [
+    true,
+    false
+   ],
+   "0008-01": [
+    false,
+    false
+   ],
+   "0009-01": [
+    false,
+    false
+   ],
+   "0010-01": [
+    false,
+    false
+   ],
+   "0010-02": [
+    true,
+    false
+   ],
+   "0012-01": [
+    false,
+    false
+   ],
+   "0013-01": [
+    false,
+    false
+   ],
+   "0014-01": [
+    true,
+    false
+   ],
+   "0015-01": [
+    true,
+    false
+   ],
+   "0016-01": [
+    false,
+    false
+   ],
+   "0017-01": [
+    false,
+    false
+   ],
+   "0018-01": [
+    false,
+    false
+   ],
+   "0019-01": [
+    false,
+    false
+   ],
+   "0020-01": [
+    false,
+    false
+   ],
+   "0021-01": [
+    false,
+    false
+   ],
+   "0022-01": [
+    false,
+    false
+   ],
+   "0023-01": [
+    false,
+    false
+   ],
+   "0024-01": [
+    false,
+    false
+   ],
+   "0025-01": [
+    false,
+    false
+   ],
+   "0028-01": [
+    true,
+    false
+   ],
+   "0029-01": [
+    true,
+    false
+   ],
+   "0031-01": [
+    false,
+    false
+   ],
+   "0032-01": [
+    false,
+    false
+   ],
+   "0033-01": [
+    false,
+    false
+   ],
+   "0034-01": [
+    true,
+    false
+   ],
+   "0035-01": [
+    true,
+    false
+   ],
+   "0036-01": [
+    false,
+    false
+   ],
+   "0037-01": [
+    false,
+    false
+   ],
+   "0038-01": [
+    false,
+    false
+   ],
+   "0039-01": [
+    true,
+    false
+   ]
+  }
+ },
+ "B1 nur synthetisch, bunt | Standort 3": {
+  "gefunden": 2,
+  "n": 14,
+  "staerkste": 0,
+  "fehl": 16.25,
+  "median": 2.1901522750718803,
+  "kreuze": 0.54375,
+  "kreuz_mm": 1.7443640037517651,
+  "kreuz_falsch": 85.5625,
+  "einzeln": {
+   "0042-01": [
+    false,
+    false
+   ],
+   "0043-01": [
+    false,
+    false
+   ],
+   "0044-01": [
+    false,
+    false
+   ],
+   "0045-01": [
+    false,
+    false
+   ],
+   "0046-01": [
+    false,
+    false
+   ],
+   "0047-01": [
+    false,
+    false
+   ],
+   "0048-01": [
+    true,
+    false
+   ],
+   "0049-01": [
+    false,
+    false
+   ],
+   "0050-01": [
+    true,
+    false
+   ],
+   "0051-01": [
+    false,
+    false
+   ],
+   "0052-01": [
+    false,
+    false
+   ],
+   "0053-01": [
+    false,
+    false
+   ],
+   "0054-01": [
+    false,
+    false
+   ],
+   "0055-01": [
+    false,
+    false
+   ]
+  }
+ },
+ "B2a mit Fotos 1+2 | Standort 1+2": {
+  "gefunden": 13,
+  "n": 33,
+  "staerkste": 0,
+  "fehl": 24.710526315789473,
+  "median": 1.9792000129535308,
+  "kreuze": 0.9315789473684211,
+  "kreuz_mm": 0.6599418126124552,
+  "kreuz_falsch": 98.42105263157895,
+  "einzeln": {
+   "0002-01": [
+    true,
+    false
+   ],
+   "0005-01": [
+    false,
+    false
+   ],
+   "0006-01": [
+    true,
+    false
+   ],
+   "0007-01": [
+    true,
+    false
+   ],
+   "0008-01": [
+    true,
+    false
+   ],
+   "0009-01": [
+    true,
+    false
+   ],
+   "0010-01": [
+    true,
+    false
+   ],
+   "0010-02": [
+    true,
+    false
+   ],
+   "0012-01": [
+    false,
+    false
+   ],
+   "0013-01": [
+    false,
+    false
+   ],
+   "0014-01": [
+    false,
+    false
+   ],
+   "0015-01": [
+    true,
+    false
+   ],
+   "0016-01": [
+    false,
+    false
+   ],
+   "0017-01": [
+    false,
+    false
+   ],
+   "0018-01": [
+    false,
+    false
+   ],
+   "0019-01": [
+    false,
+    false
+   ],
+   "0020-01": [
+    false,
+    false
+   ],
+   "0021-01": [
+    true,
+    false
+   ],
+   "0022-01": [
+    false,
+    false
+   ],
+   "0023-01": [
+    true,
+    false
+   ],
+   "0024-01": [
+    false,
+    false
+   ],
+   "0025-01": [
+    false,
+    false
+   ],
+   "0028-01": [
+    false,
+    false
+   ],
+   "0029-01": [
+    true,
+    false
+   ],
+   "0031-01": [
+    false,
+    false
+   ],
+   "0032-01": [
+    true,
+    false
+   ],
+   "0033-01": [
+    false,
+    false
+   ],
+   "0034-01": [
+    false,
+    false
+   ],
+   "0035-01": [
+    false,
+    false
+   ],
+   "0036-01": [
+    false,
+    false
+   ],
+   "0037-01": [
+    false,
+    false
+   ],
+   "0038-01": [
+    false,
+    false
+   ],
+   "0039-01": [
+    true,
+    false
+   ]
+  }
+ },
+ "B2a mit Fotos 1+2 | Standort 3": {
+  "gefunden": 3,
+  "n": 14,
+  "staerkste": 1,
+  "fehl": 11.5625,
+  "median": 1.8506016839340662,
+  "kreuze": 0.621875,
+  "kreuz_mm": 1.702086685181617,
+  "kreuz_falsch": 75.3125,
+  "einzeln": {
+   "0042-01": [
+    true,
+    false
+   ],
+   "0043-01": [
+    false,
+    false
+   ],
+   "0044-01": [
+    true,
+    true
+   ],
+   "0045-01": [
+    false,
+    false
+   ],
+   "0046-01": [
+    false,
+    false
+   ],
+   "0047-01": [
+    false,
+    false
+   ],
+   "0048-01": [
+    false,
+    false
+   ],
+   "0049-01": [
+    false,
+    false
+   ],
+   "0050-01": [
+    true,
+    false
+   ],
+   "0051-01": [
+    false,
+    false
+   ],
+   "0052-01": [
+    false,
+    false
+   ],
+   "0053-01": [
+    false,
+    false
+   ],
+   "0054-01": [
+    false,
+    false
+   ],
+   "0055-01": [
+    false,
+    false
+   ]
+  }
+ },
+ "B2b mit Fotos 3 | Standort 1+2": {
+  "gefunden": 10,
+  "n": 33,
+  "staerkste": 1,
+  "fehl": 26.13157894736842,
+  "median": 1.3273147672193133,
+  "kreuze": 0.9710526315789474,
+  "kreuz_mm": 0.6929433391523092,
+  "kreuz_falsch": 114.0,
+  "einzeln": {
+   "0002-01": [
+    true,
+    true
+   ],
+   "0005-01": [
+    false,
+    false
+   ],
+   "0006-01": [
+    false,
+    false
+   ],
+   "0007-01": [
+    true,
+    false
+   ],
+   "0008-01": [
+    false,
+    false
+   ],
+   "0009-01": [
+    false,
+    false
+   ],
+   "0010-01": [
+    false,
+    false
+   ],
+   "0010-02": [
+    false,
+    false
+   ],
+   "0012-01": [
+    false,
+    false
+   ],
+   "0013-01": [
+    false,
+    false
+   ],
+   "0014-01": [
+    true,
+    false
+   ],
+   "0015-01": [
+    true,
+    false
+   ],
+   "0016-01": [
+    false,
+    false
+   ],
+   "0017-01": [
+    false,
+    false
+   ],
+   "0018-01": [
+    false,
+    false
+   ],
+   "0019-01": [
+    true,
+    false
+   ],
+   "0020-01": [
+    false,
+    false
+   ],
+   "0021-01": [
+    true,
+    false
+   ],
+   "0022-01": [
+    false,
+    false
+   ],
+   "0023-01": [
+    false,
+    false
+   ],
+   "0024-01": [
+    false,
+    false
+   ],
+   "0025-01": [
+    false,
+    false
+   ],
+   "0028-01": [
+    true,
+    false
+   ],
+   "0029-01": [
+    true,
+    false
+   ],
+   "0031-01": [
+    false,
+    false
+   ],
+   "0032-01": [
+    true,
+    false
+   ],
+   "0033-01": [
+    false,
+    false
+   ],
+   "0034-01": [
+    false,
+    false
+   ],
+   "0035-01": [
+    false,
+    false
+   ],
+   "0036-01": [
+    false,
+    false
+   ],
+   "0037-01": [
+    false,
+    false
+   ],
+   "0038-01": [
+    false,
+    false
+   ],
+   "0039-01": [
+    true,
+    false
+   ]
+  }
+ },
+ "B2b mit Fotos 3 | Standort 3": {
+  "gefunden": 7,
+  "n": 14,
+  "staerkste": 3,
+  "fehl": 12.25,
+  "median": 1.923980841125924,
+  "kreuze": 0.803125,
+  "kreuz_mm": 1.6742733678781405,
+  "kreuz_falsch": 62.875,
+  "einzeln": {
+   "0042-01": [
+    true,
+    true
+   ],
+   "0043-01": [
+    true,
+    true
+   ],
+   "0044-01": [
+    true,
+    false
+   ],
+   "0045-01": [
+    false,
+    false
+   ],
+   "0046-01": [
+    false,
+    false
+   ],
+   "0047-01": [
+    true,
+    false
+   ],
+   "0048-01": [
+    true,
+    false
+   ],
+   "0049-01": [
+    false,
+    false
+   ],
+   "0050-01": [
+    true,
+    false
+   ],
+   "0051-01": [
+    false,
+    false
+   ],
+   "0052-01": [
+    true,
+    true
+   ],
+   "0053-01": [
+    false,
+    false
+   ],
+   "0054-01": [
+    false,
+    false
+   ],
+   "0055-01": [
+    false,
+    false
+   ]
+  }
+ },
+ "C2a laenger, Fotos 1+2 | Standort 1+2": {
+  "gefunden": 31,
+  "n": 33,
+  "staerkste": 13,
+  "fehl": 16.55263157894737,
+  "median": 0.6518610172549757,
+  "kreuze": 0.993421052631579,
+  "kreuz_mm": 0.65345466056691,
+  "kreuz_falsch": 47.973684210526315,
+  "einzeln": {
+   "0002-01": [
+    true,
+    true
+   ],
+   "0005-01": [
+    true,
+    false
+   ],
+   "0006-01": [
+    true,
+    true
+   ],
+   "0007-01": [
+    true,
+    true
+   ],
+   "0008-01": [
+    true,
+    true
+   ],
+   "0009-01": [
+    true,
+    true
+   ],
+   "0010-01": [
+    true,
+    false
+   ],
+   "0010-02": [
+    true,
+    false
+   ],
+   "0012-01": [
+    true,
+    true
+   ],
+   "0013-01": [
+    true,
+    true
+   ],
+   "0014-01": [
+    true,
+    false
+   ],
+   "0015-01": [
+    true,
+    true
+   ],
+   "0016-01": [
+    true,
+    false
+   ],
+   "0017-01": [
+    true,
+    true
+   ],
+   "0018-01": [
+    true,
+    false
+   ],
+   "0019-01": [
+    true,
+    true
+   ],
+   "0020-01": [
+    false,
+    false
+   ],
+   "0021-01": [
+    true,
+    true
+   ],
+   "0022-01": [
+    true,
+    false
+   ],
+   "0023-01": [
+    true,
+    true
+   ],
+   "0024-01": [
+    true,
+    false
+   ],
+   "0025-01": [
+    true,
+    false
+   ],
+   "0028-01": [
+    true,
+    false
+   ],
+   "0029-01": [
+    true,
+    false
+   ],
+   "0031-01": [
+    false,
+    false
+   ],
+   "0032-01": [
+    true,
+    false
+   ],
+   "0033-01": [
+    true,
+    false
+   ],
+   "0034-01": [
+    true,
+    false
+   ],
+   "0035-01": [
+    true,
+    false
+   ],
+   "0036-01": [
+    true,
+    false
+   ],
+   "0037-01": [
+    true,
+    false
+   ],
+   "0038-01": [
+    true,
+    false
+   ],
+   "0039-01": [
+    true,
+    true
+   ]
+  }
+ },
+ "C2a laenger, Fotos 1+2 | Standort 3": {
+  "gefunden": 5,
+  "n": 14,
+  "staerkste": 2,
+  "fehl": 11.0625,
+  "median": 0.5727278997231479,
+  "kreuze": 0.74375,
+  "kreuz_mm": 1.6088587438324775,
+  "kreuz_falsch": 34.1875,
+  "einzeln": {
+   "0042-01": [
+    true,
+    false
+   ],
+   "0043-01": [
+    true,
+    false
+   ],
+   "0044-01": [
+    true,
+    true
+   ],
+   "0045-01": [
+    false,
+    false
+   ],
+   "0046-01": [
+    false,
+    false
+   ],
+   "0047-01": [
+    false,
+    false
+   ],
+   "0048-01": [
+    false,
+    false
+   ],
+   "0049-01": [
+    false,
+    false
+   ],
+   "0050-01": [
+    true,
+    true
+   ],
+   "0051-01": [
+    false,
+    false
+   ],
+   "0052-01": [
+    false,
+    false
+   ],
+   "0053-01": [
+    false,
+    false
+   ],
+   "0054-01": [
+    false,
+    false
+   ],
+   "0055-01": [
+    true,
+    false
+   ]
+  }
+ },
+ "C2b laenger, Fotos 3 | Standort 1+2": {
+  "gefunden": 16,
+  "n": 33,
+  "staerkste": 4,
+  "fehl": 27.657894736842106,
+  "median": 0.9958495256961991,
+  "kreuze": 0.9921052631578947,
+  "kreuz_mm": 0.7217491312468898,
+  "kreuz_falsch": 48.526315789473685,
+  "einzeln": {
+   "0002-01": [
+    true,
+    false
+   ],
+   "0005-01": [
+    false,
+    false
+   ],
+   "0006-01": [
+    true,
+    false
+   ],
+   "0007-01": [
+    true,
+    true
+   ],
+   "0008-01": [
+    true,
+    false
+   ],
+   "0009-01": [
+    false,
+    false
+   ],
+   "0010-01": [
+    true,
+    false
+   ],
+   "0010-02": [
+    true,
+    false
+   ],
+   "0012-01": [
+    false,
+    false
+   ],
+   "0013-01": [
+    false,
+    false
+   ],
+   "0014-01": [
+    false,
+    false
+   ],
+   "0015-01": [
+    true,
+    false
+   ],
+   "0016-01": [
+    false,
+    false
+   ],
+   "0017-01": [
+    true,
+    true
+   ],
+   "0018-01": [
+    false,
+    false
+   ],
+   "0019-01": [
+    false,
+    false
+   ],
+   "0020-01": [
+    false,
+    false
+   ],
+   "0021-01": [
+    true,
+    true
+   ],
+   "0022-01": [
+    false,
+    false
+   ],
+   "0023-01": [
+    true,
+    false
+   ],
+   "0024-01": [
+    false,
+    false
+   ],
+   "0025-01": [
+    false,
+    false
+   ],
+   "0028-01": [
+    true,
+    false
+   ],
+   "0029-01": [
+    true,
+    false
+   ],
+   "0031-01": [
+    false,
+    false
+   ],
+   "0032-01": [
+    true,
+    false
+   ],
+   "0033-01": [
+    false,
+    false
+   ],
+   "0034-01": [
+    false,
+    false
+   ],
+   "0035-01": [
+    true,
+    false
+   ],
+   "0036-01": [
+    false,
+    false
+   ],
+   "0037-01": [
+    false,
+    false
+   ],
+   "0038-01": [
+    true,
+    false
+   ],
+   "0039-01": [
+    true,
+    true
+   ]
+  }
+ },
+ "C2b laenger, Fotos 3 | Standort 3": {
+  "gefunden": 13,
+  "n": 14,
+  "staerkste": 12,
+  "fehl": 11.375,
+  "median": 1.4911095373161642,
+  "kreuze": 0.9875,
+  "kreuz_mm": 1.4136090943106785,
+  "kreuz_falsch": 13.6875,
+  "einzeln": {
+   "0042-01": [
+    true,
+    true
+   ],
+   "0043-01": [
+    true,
+    true
+   ],
+   "0044-01": [
+    true,
+    true
+   ],
+   "0045-01": [
+    true,
+    true
+   ],
+   "0046-01": [
+    true,
+    true
+   ],
+   "0047-01": [
+    true,
+    true
+   ],
+   "0048-01": [
+    true,
+    false
+   ],
+   "0049-01": [
+    false,
+    false
+   ],
+   "0050-01": [
+    true,
+    true
+   ],
+   "0051-01": [
+    true,
+    true
+   ],
+   "0052-01": [
+    true,
+    true
+   ],
+   "0053-01": [
+    true,
+    true
+   ],
+   "0054-01": [
+    true,
+    true
+   ],
+   "0055-01": [
+    true,
+    true
+   ]
+  }
+ }
+}

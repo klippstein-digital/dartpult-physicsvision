@@ -1,0 +1,42 @@
+DARTPULT PHYSICSVISION – TRAINING
+
+Das Programm bringt einem kleinen Netz bei, Pfeilspitzen zu erkennen. Es lernt nur
+an berechneten Bildern, deine Fotos sind nicht enthalten. Alles bleibt in diesem
+Ordner. Zum Entfernen genügt es, den Ordner zu löschen.
+
+
+WINDOWS-PC (empfohlen)
+
+1. ZIP-Datei mit der rechten Maustaste anklicken, „Alle extrahieren“.
+2. Im neuen Ordner „Windows-Start.bat“ doppelklicken. Warnt Windows:
+   „Weitere Informationen“, dann „Trotzdem ausführen“.
+3. Beim ersten Start lädt das Programm etwa 3 GB. Es braucht 15 GB freien Platz.
+4. Danach misst es die Geschwindigkeit und schlägt eine Dauer vor. Mit der
+   Eingabetaste startest du. Ohne Eingabe geht es nach 60 Sekunden von selbst los.
+
+
+MAC (mit Apple-Chip)
+
+1. ZIP-Datei doppelklicken, damit der Ordner „dartpult-training“ entsteht.
+2. „Terminal“ öffnen und diese Zeile eingeben:
+   bash ~/Downloads/dartpult-training/Mac-Start.sh
+3. Netzteil anschließen und den Deckel offen lassen.
+Nicht gleichzeitig mit den nächtlichen App-Tests laufen lassen (22 bis 7 Uhr).
+
+
+UNTERBRECHEN UND WEITERMACHEN
+
+Strg+C drücken (auch am Mac: ctrl+C). Zum Weitermachen dieselbe Datei noch einmal
+starten. Nach einem Absturz oder Neustart gehen höchstens rund fünf Minuten verloren.
+
+
+WENN ES FERTIG IST
+
+Im Ordner liegt „ergebnis.zip“ (etwa 20 MB). Diese Datei an Claude schicken.
+
+
+WENN ETWAS NICHT GEHT
+
+Die Dateien „verlauf.txt“ und „einrichtung.txt“ aus dem Ordner „arbeit“ an Claude
+schicken. Meldet das Programm ein Problem mit der Grafikkarte, hilft meist ein neuer
+NVIDIA-Treiber.
